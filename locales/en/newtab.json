@@ -219,8 +219,8 @@
       "title": "Failed to cache online wallpaper"
     },
     "welcome": {
-      "message": "Thanks for installing Lemon New Tab! Customize your new tab page in the settings (bottom-right corner).",
-      "title": "Welcome to Lemon New Tab"
+      "message": "Thanks for installing Fulu New Tab! Customize your new tab page in the settings (bottom-right corner).",
+      "title": "Welcome to Fulu New Tab"
     }
   },
   "quickLinks": {
@@ -314,7 +314,7 @@
     "searchEngineNotFound": "Search engine not found",
     "searchFor": "Search"
   },
-  "sponsor": "This extension was created by me in my spare time to solve my own needs, and I'm thrilled it helps you too! If you enjoy it, please consider giving it a ⭐ on GitHub—it means a lot to me. Feel free to share your ideas or feedback at: redlnn@outlook.com. Thank you!",
+  "sponsor": "A local-first open-source new tab extension, forked and re-skinned from Lemon New Tab by hhym. If you like it, a ⭐ on GitHub means a lot. Ideas or bug reports are welcome as issues: https://github.com/hhym/fulu-new-tab/issues .",
   "time": {
     "afternoon": "",
     "dawn": "",

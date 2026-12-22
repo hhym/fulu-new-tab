@@ -42,12 +42,12 @@ function handleClose() {
           <p>{{ t('changelog.otherVersions.description') }}</p>
           <ul>
             <li>
-              <a href="https://github.com/Redlnn/lemon-new-tab/blob/master/docs/CHANGELOG.md">
+              <a href="https://github.com/hhym/fulu-new-tab/blob/master/docs/CHANGELOG.md">
                 {{ t('changelog.otherVersions.linkZhCN') }}
               </a>
             </li>
             <li>
-              <a href="https://github.com/Redlnn/lemon-new-tab/blob/master/docs/CHANGELOG_en.md">
+              <a href="https://github.com/hhym/fulu-new-tab/blob/master/docs/CHANGELOG_en.md">
                 {{ t('changelog.otherVersions.linkEn') }}
               </a>
             </li>

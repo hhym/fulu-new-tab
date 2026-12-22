@@ -1,6 +1,6 @@
 {
-  "name": "lemon-new-tab",
-  "version": "4.2.0",
+  "name": "fulu-new-tab",
+  "version": "4.2.1",
   "private": true,
   "type": "module",
   "scripts": {

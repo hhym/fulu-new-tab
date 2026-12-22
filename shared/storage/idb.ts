@@ -38,7 +38,7 @@ export interface LemonDBSchema extends DBSchema {
   wallpaperLibrary: Store<unknown>
 }
 
-const DB_NAME = '柠檬起始页'
+const DB_NAME = '葫芦新标签'
 const DB_VERSION = 1
 const REQUIRED_STORES = [
   'favicon',

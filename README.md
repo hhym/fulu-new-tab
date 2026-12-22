@@ -1,27 +1,34 @@
-[![lemon-new-tab](https://socialify.git.ci/redlnn/lemon-new-tab/image?custom_description=%E4%B8%80%E4%B8%AA%E7%AE%80%E7%BA%A6%E7%9A%84%E7%BA%AF%E6%9C%AC%E5%9C%B0%E6%96%B0%E6%A0%87%E7%AD%BE%E9%A1%B5%E6%89%A9%E5%B1%95&description=1&font=Jost&language=1&logo=https%3A%2F%2Fraw.githubusercontent.com%2FRedlnn%2Flemon-new-tab%2Frefs%2Fheads%2Fmaster%2Fassets%2Ficon.svg&owner=1&pattern=Circuit+Board&stargazers=1&theme=Auto)](https://lemon.redlnn.top)
+[![fulu-new-tab](https://socialify.git.ci/hhym/fulu-new-tab/image?custom_description=%E4%B8%80%E4%B8%AA%E7%AE%80%E7%BA%A6%E7%9A%84%E7%BA%AF%E6%9C%AC%E5%9C%B0%E6%96%B0%E6%A0%87%E7%AD%BE%E9%A1%B5%E6%89%A9%E5%B1%95%EF%BC%88%E8%83%A1%E8%8A%A6%E6%8D%A2%E8%82%A4%E7%89%88%EF%BC%89&description=1&font=Jost&language=1&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fhhym%2Ffulu-new-tab%2Frefs%2Fheads%2Fmaster%2Fassets%2Ficon.svg&owner=1&pattern=Circuit+Board&stargazers=1&theme=Auto)](https://github.com/hhym/fulu-new-tab)
 
 <div align="center">
 
-[Enlgish](README_en.md) | 简体中文\
+[English](README_en.md) | 简体中文\
 [服务条款](docs/TERMS_OF_SERVICE.md) | [隐私政策](docs/PRIVACY_POLICY.md) |
-[BiliBili](https://www.bilibili.com/video/BV1iEx46KE8M)
+[问题反馈](https://github.com/hhym/fulu-new-tab/issues)
 
 </div>
 
 ## 安装
 
-目前扩展已在 [Chrome Web Store](https://chromewebstore.google.com/detail/bhbpmpflnpnkjanfgbjjhldccbckjohb)
-、[Microsoft Edge Add-Ons](https://microsoftedge.microsoft.com/addons/detail/keikkgfgidagjlicckkangkfgnbdjdnh)
-和 [Firefox Browser Add-Ons](https://addons.mozilla.org/firefox/addon/lemon-new-tab/)
-上架
+本仓库是个人维护的换肤版本，**没有上架任何扩展商店**，请自行构建后以「加载已解压的扩展程序」方式安装：
 
-> 你也可以 Clone 下来手动 Build 一份来使用
+1. 按下方[构建](#构建)步骤生成 `.output/chrome-mv3`（Firefox 为 `.output/firefox-mv3`）
+2. Chrome / Edge 打开 `chrome://extensions`，开启「开发者模式」，点「加载已解压的扩展程序」，选择该目录
+3. Firefox 打开 `about:debugging#/runtime/this-firefox`，「临时载入附加组件」选择 `.output/firefox-mv3/manifest.json`
+
+## 关于这个仓库
+
+本仓库是 [柠檬起始页 / lemon-new-tab](https://github.com/Redlnn/lemon-new-tab)（AGPL-3.0）的个人换肤分支，改名为**葫芦新标签**：
+
+- 换掉了扩展名、描述、关于页与应用内文案，重绘了葫芦图标与全尺寸 PNG
+- 保留了上游的全部功能与内部实现，方便继续跟随上游更新
+- 为保证与上游备份、同步数据互通，WebDAV 所有权标记等协议字段仍是 `lemon-new-tab`；浏览器内数据库与同步目录已改为独立命名，可与原版并存
 
 ## 特性
 
 让每次打开新标签页，都成为一次轻快、顺手又赏心悦目的开始。
 
-柠檬起始页是一款本地优先的开源浏览器扩展，无需额外注册账号。核心设置和个性化内容保存在浏览器中，页面加载迅速、界面简洁，也没有资讯流和广告干扰。
+葫芦新标签是一款本地优先的开源浏览器扩展，无需额外注册账号。核心设置和个性化内容保存在浏览器中，页面加载迅速、界面简洁，也没有资讯流和广告干扰。
 
 **🔍 灵活搜索**\
 &emsp;&ensp;支持 Bing、Google、百度、DuckDuckGo、Yandex 等搜索引擎，提供搜索联想、搜索历史和自定义搜索引擎，让你用熟悉的方式快速找到内容。
@@ -48,7 +55,7 @@
 &emsp;&ensp;支持导入、导出扩展设置，方便备份当前内容或迁移到其他设备
 
 **⚛️ 使用更放心**\
-&emsp;&ensp;柠檬起始页以 AGPL-3.0 许可证[开源](#license)，不会主动收集、发送任何隐私。支持 Chrome、Edge、Firefox，无论用什么浏览器都能获得一致的体验
+&emsp;&ensp;葫芦新标签以 AGPL-3.0 许可证[开源](#license)，不会主动收集、发送任何隐私。支持 Chrome、Edge、Firefox，无论用什么浏览器都能获得一致的体验
 
 ## 更新日志（Changelog）
 
@@ -65,19 +72,16 @@
 |             Edge Mobile              |  ❌  |  无法取代原生新标签页  |
 | 其他基于 Chromium<br/>的移动端浏览器 |  ❓  |        未经测试        |
 
-> 柠檬起始页自适应横竖屏模式，但未在移动端浏览器上测试及上架，故不保证兼容性
+> 葫芦新标签自适应横竖屏模式，但未在移动端浏览器上测试及上架，故不保证兼容性
 
 ## 预览图
 
 <details>
 <summary>点击展开图片</summary>
 
-![普通主页](./preview/1.webp)\
-![纯色背景主页](./preview/2.webp)\
-![带Dock和大时钟的主页](./preview/3.webp)\
-![Launchpad](./preview/4.webp)\
-![搜索页面](./preview/5.webp)\
-![设置页面](./preview/6.webp)
+![葫芦新标签主页](./preview/1.webp)\
+![设置页面](./preview/2.webp)\
+![关于页](./preview/3.webp)
 
 </details>
 
@@ -87,7 +91,7 @@
 > 本扩展模仿了青柠起始页的部分样式，根据个人需求开发，
 > 很多功能都没有，但欢迎 PR，提 Issue 不一定会实现噢
 
-|           主要功能           | 柠檬起始页 |    青柠起始页    |
+|           主要功能           | 葫芦新标签 |    青柠起始页    |
 | :--------------------------: | :--------: | :--------------: |
 |         最常访问网站         |     ✅     |        ❌        |
 |        查找浏览器书签        |     ✅     |        ❌        |
@@ -134,8 +138,8 @@
 #### 如果你使用 Chrome 浏览器
 
 ```sh
-git clone https://github.com/Redlnn/lemon-new-tab.git
-cd lemon-new-tab
+git clone https://github.com/hhym/fulu-new-tab.git
+cd fulu-new-tab
 pnpm install
 # pnpm dev  # 运行开发环境，会启动一个独立的浏览器
 # 构建
@@ -146,13 +150,23 @@ pnpm zip  # 打包 Chrome 扩展
 #### 如果你使用 Firefox 浏览器
 
 ```sh
-git clone https://github.com/Redlnn/lemon-new-tab.git
-cd lemon-new-tab
+git clone https://github.com/hhym/fulu-new-tab.git
+cd fulu-new-tab
 pnpm install
 # pnpm dev  # 运行开发环境，会启动一个独立的浏览器
 # 构建
 pnpm build:firefox  # 构建为（未打包和签名的）Firefox 扩展
 pnpm zip:firefox  # 打包 Firefox 扩展
+```
+
+#### 如果你使用 Edge 浏览器
+
+```sh
+git clone https://github.com/hhym/fulu-new-tab.git
+cd fulu-new-tab
+pnpm install
+pnpm build:edge  # 构建为 Edge 扩展
+pnpm zip:edge  # 打包 Edge 扩展
 ```
 
 ## 已知问题
@@ -168,7 +182,8 @@ pnpm zip:firefox  # 打包 Firefox 扩展
 
 ## 鸣谢
 
-- [青柠起始页](https://limestart.cn/)：柠檬起始页的模仿对象，模仿了布局和动画，参考了部分 CSS
+- [柠檬起始页 / lemon-new-tab](https://github.com/Redlnn/lemon-new-tab)：本仓库的上游项目，葫芦新标签的全部功能与实现均来自这里
+- [青柠起始页](https://limestart.cn/)：上游项目的模仿对象，布局和动画的灵感来源
 - [Light Tab Page 轻标签页](https://github.com/Devifish/light-tab-page)：自定义壁纸储存的实现来源
 - [今日诗词](https://www.jinrishici.com/) 和 [一言](https://hitokoto.cn/)：提供一言内容
 - [Deskland](https://github.com/BLEZZ0102/Deskland)：动态壁纸的来源与灵感
@@ -177,4 +192,4 @@ pnpm zip:firefox  # 打包 Firefox 扩展
 
 本项目的代码以 AGPL-3.0 许可证开源。第三方代码、素材及品牌标识可能适用各自的许可或权利声明，具体事项见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
-> 本项目自 v3.2.3 版本（commit 65a894c0d8009d274618c5004a634d7359b2b0a6）起采用 AGPL-3.0 许可证开源，之前版本采用 MIT 许可证开源
+> 上游 lemon-new-tab 自 v3.2.3 版本（commit 65a894c0d8009d274618c5004a634d7359b2b0a6）起采用 AGPL-3.0 许可证开源，之前版本采用 MIT 许可证开源。本换肤分支沿用 AGPL-3.0，并保留上游作者署名与版权声明。

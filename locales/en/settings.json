@@ -870,7 +870,7 @@
       "errors": {
         "authentication": "The password is incorrect or this account was denied. Check the username, password, or app password.",
         "encryption": "This vault is encrypted. Enter the correct independent sync encryption password under Advanced settings.",
-        "foreign": "This directory contains data not owned by Lemon New Tab. Use an empty or correct extension-only directory.",
+        "foreign": "This directory contains data not owned by Fulu New Tab. Use an empty or correct extension-only directory.",
         "format": "This sync format was created by a newer extension. Upgrade the extension first.",
         "network": "The browser could not send the request. Open the server address in a normal tab to verify the address and HTTPS certificate, then check the network, proxy, and redirects.",
         "permission": "Access to this exact WebDAV server was not granted, so the connection was not saved.",
@@ -885,7 +885,7 @@
       "next": "Next",
       "scan": {
         "empty": "The directory is empty and can host a new sync vault",
-        "emptyNote": "LemonNewTab and its first version are only created after final confirmation.",
+        "emptyNote": "FuluNewTab and its first version are only created after final confirmation.",
         "existing": "An existing sync vault was found",
         "existingNote": "Ownership and version integrity were verified. This device is compared next.",
         "remote-conflict": "The remote vault has multiple version branches",

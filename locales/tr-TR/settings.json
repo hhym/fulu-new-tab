@@ -870,7 +870,7 @@
       "errors": {
         "authentication": "Parola yanlış veya sağlayıcı bu hesaba erişimi reddetti. Kullanıcı adını, parolayı veya uygulama parolasını kontrol edin.",
         "encryption": "Bu kasa şifreli. Gelişmiş ayarlarda doğru bağımsız eşitleme şifreleme parolasını girin.",
-        "foreign": "Bu dizinde Lemon New Tab’a ait olmayan veriler var. Boş veya doğru uzantıya özel dizini kullanın.",
+        "foreign": "Bu dizinde Fulu New Tab’a ait olmayan veriler var. Boş veya doğru uzantıya özel dizini kullanın.",
         "format": "Bu eşitleme biçimi uzantının daha yeni bir sürümüyle oluşturulmuş. Önce uzantıyı güncelleyin.",
         "network": "Tarayıcı isteği gönderemedi. Sunucu adresini normal bir sekmede açarak adresi ve HTTPS sertifikasını doğrulayın; ardından ağı, proxy’yi ve yönlendirmeleri kontrol edin.",
         "permission": "Bu WebDAV sunucusuna erişim izni verilmediği için bağlantı kaydedilmedi.",
@@ -885,7 +885,7 @@
       "next": "İleri",
       "scan": {
         "empty": "Dizin boş ve yeni bir eşitleme kasası oluşturulabilir",
-        "emptyNote": "LemonNewTab dizini ve ilk sürüm yalnızca son onaydan sonra oluşturulur.",
+        "emptyNote": "FuluNewTab dizini ve ilk sürüm yalnızca son onaydan sonra oluşturulur.",
         "existing": "Mevcut bir eşitleme kasası bulundu",
         "existingNote": "Sahiplik işareti ve sürüm bütünlüğü doğrulandı. Sonraki adımda bu cihazdaki veriler karşılaştırılacak.",
         "remote-conflict": "Uzak kasada birden fazla sürüm dalı var",

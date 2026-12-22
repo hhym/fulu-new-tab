@@ -36,7 +36,7 @@ const form = ref({
   username: '',
   password: '',
   deviceName: '',
-  directory: 'LemonNewTab',
+  directory: 'FuluNewTab',
   rememberPassword: true,
   encrypted: false,
   encryptionPassword: '',
@@ -113,7 +113,7 @@ function createInput(): BrowserWebDavSetupInput {
       password: form.value.password,
       insecureHttpApproval,
     },
-    directory: form.value.directory.trim() || 'LemonNewTab',
+    directory: form.value.directory.trim() || 'FuluNewTab',
     deviceName: form.value.deviceName.trim() || undefined,
     encryptionPassword: effectiveEncryption.value
       ? form.value.encryptionPassword || undefined

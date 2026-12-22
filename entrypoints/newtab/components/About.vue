@@ -1,16 +1,13 @@
 <script setup lang="ts">
 import { useDateFormat, useNow } from '@vueuse/core'
 
-import Chrome from '~icons/fa7-brands/chrome'
-import Edge from '~icons/fa7-brands/edge'
-import Firefox from '~icons/fa7-brands/firefox-browser'
 import Github from '~icons/fa7-brands/github'
+import Issue from '~icons/ic/round-error-outline'
 
 import { browser } from 'wxt/browser'
 
 import { version } from '@/package.json'
 
-import BiliBili from '@newtab/assets/bili_gray.svg?component'
 import BaseDialog from '@newtab/components/BaseDialog.vue'
 
 const year = useDateFormat(useNow(), 'YYYY')
@@ -22,7 +19,7 @@ const opened = defineModel<boolean>({ required: true })
   <base-dialog v-model="opened" container-class="about__dialog noselect">
     <section>
       <div class="ext-icon">
-        <a href="https://lemon.redlnn.top" target="_blank">
+        <a href="https://github.com/hhym/fulu-new-tab" target="_blank">
           <div class="ext-icon__container"></div>
         </a>
       </div>
@@ -30,35 +27,18 @@ const opened = defineModel<boolean>({ required: true })
       <div class="ext-version">{{ version }}</div>
       <div class="copyright">
         ©&nbsp;{{ year }}&nbsp;
-        <el-link underline="never" href="https://redlnn.top"> Red_lnn </el-link>
+        <el-link underline="never" href="https://github.com/hhym"> hhym </el-link>
       </div>
       <el-space class="ext-links" :size="12">
-        <el-link
-          :underline="'never'"
-          target="_blank"
-          href="https://chromewebstore.google.com/detail/bhbpmpflnpnkjanfgbjjhldccbckjohb"
-        >
-          <el-icon :size="20"><Chrome /></el-icon>
-        </el-link>
-        <el-link
-          :underline="'never'"
-          target="_blank"
-          href="https://microsoftedge.microsoft.com/addons/detail/keikkgfgidagjlicckkangkfgnbdjdnh"
-        >
-          <el-icon :size="20"><Edge /></el-icon>
-        </el-link>
-        <el-link
-          :underline="'never'"
-          target="_blank"
-          href="https://addons.mozilla.org/firefox/addon/lemon-new-tab/"
-        >
-          <el-icon :size="20"><Firefox /></el-icon>
-        </el-link>
-        <el-link underline="never" target="_blank" href="https://github.com/Redlnn/lemon-new-tab/">
+        <el-link underline="never" target="_blank" href="https://github.com/hhym/fulu-new-tab/">
           <el-icon :size="20"><Github /></el-icon>
         </el-link>
-        <el-link :underline="'never'" target="_blank" href="https://space.bilibili.com/20858581">
-          <el-icon :size="20"><bili-bili /></el-icon>
+        <el-link
+          :underline="'never'"
+          target="_blank"
+          href="https://github.com/hhym/fulu-new-tab/issues/new"
+        >
+          <el-icon :size="20"><Issue /></el-icon>
         </el-link>
       </el-space>
     </section>

@@ -276,7 +276,7 @@ async function exportBackup() {
   const loading = showLoading(t('other.importExport.exporting'))
   try {
     const { json, omissions } = await createBrowserJsonBackup()
-    downloadBlob(new Blob([json], { type: 'application/json' }), 'lemon-new-tab-backup.json')
+    downloadBlob(new Blob([json], { type: 'application/json' }), 'fulu-new-tab-backup.json')
     if (omissions.length)
       ElMessage.warning(t('other.importExport.omittedIcons', { count: omissions.length }))
   } catch (error) {

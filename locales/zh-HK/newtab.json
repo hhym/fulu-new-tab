@@ -314,7 +314,7 @@
     "searchEngineNotFound": "找不到搜尋引擎",
     "searchFor": "搜尋"
   },
-  "sponsor": "呢個擴充功能是我利用業餘時間開發的小工具，好開心能幫到你！如果你鍾意佢嘅話，唔妨俾個 Star ⭐ 來支持一下，咁對我嚟講意義重大。如果有任何想法或建議，都歡迎透過郵箱聯繫我：redlnn@outlook.com。多謝你嘅信任！",
+  "sponsor": "呢個係一個本地優先嘅開源新標籤頁擴充功能，由 hhym 基於檸檬起始頁二次開發同換膚。如果你鍾意佢，歡迎去 GitHub 畀個 Star ⭐；有意見或者建議可以直接開 Issue：https://github.com/hhym/fulu-new-tab/issues 。",
   "time": {
     "afternoon": "下午",
     "dawn": "凌晨",

@@ -15,7 +15,7 @@ import { changelogPlugin } from './scripts/changelog.ts'
 
 const baseManifest = {
   name: '__MSG_extension_name__',
-  author: 'Red_lnn<lemon@redlnn.top>',
+  author: 'hhym<https://github.com/hhym>',
   description: '__MSG_extension_description__',
   default_locale: 'en',
   icons: {
@@ -48,7 +48,7 @@ const firefoxManifest = {
   },
   browser_specific_settings: {
     gecko: {
-      id: '{25566b3f-eaeb-4f05-aac6-da1efc2dc1fd}',
+      id: '{1015ede9-0773-4610-9fa8-29eedfefe8ed}',
       data_collection_permissions: {
         required: ['bookmarksInfo', 'browsingActivity'],
       },

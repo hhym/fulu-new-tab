@@ -219,8 +219,8 @@
       "title": "Çevrimiçi duvar kağıdı önbelleğe alınamadı"
     },
     "welcome": {
-      "message": "Lemon New Tab'i kurduğunuz için teşekkürler! Yeni sekme sayfanızı ayarlardan (sağ alt köşe) özelleştirin.",
-      "title": "Lemon New Tab'e Hoş Geldiniz"
+      "message": "Fulu New Tab'i kurduğunuz için teşekkürler! Yeni sekme sayfanızı ayarlardan (sağ alt köşe) özelleştirin.",
+      "title": "Fulu New Tab'e Hoş Geldiniz"
     }
   },
   "quickLinks": {
@@ -314,7 +314,7 @@
     "searchEngineNotFound": "Arama motoru bulunamadı",
     "searchFor": "Ara"
   },
-  "sponsor": "Bu uzantı, kendi ihtiyaçlarımı çözmek için boş zamanlarımda tarafımdan oluşturuldu ve size de yardımcı olmasına çok sevindim! Beğendiyseniz, lütfen GitHub'da ⭐ vermeyi düşünün—bu benim için çok değerli. Fikirlerinizi veya geri bildirimlerinizi şu adrese göndermekten çekinmeyin: redlnn@outlook.com. Teşekkür ederim!",
+  "sponsor": "Yerel öncelikli, açık kaynaklı bir yeni sekme uzantısı; hhym tarafından Lemon New Tab üzerine geliştirilip yeniden temalandırıldı. Beğendiyseniz GitHub'da ⭐ vermeniz çok değerli. Fikir ve hata bildirimleri için issue açabilirsiniz: https://github.com/hhym/fulu-new-tab/issues .",
   "time": {
     "afternoon": "",
     "dawn": "",

@@ -604,7 +604,7 @@ export class WebDavVaultRepository {
   readonly directory: string
   private readonly client: WebDavClient
 
-  constructor(client: WebDavClient, directory = 'LemonNewTab') {
+  constructor(client: WebDavClient, directory = 'FuluNewTab') {
     this.client = client
     this.directory = normalizeVaultDirectory(directory)
   }

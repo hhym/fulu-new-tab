@@ -3,7 +3,7 @@ function renderStartupError(error: unknown) {
   const fallback = document.getElementById('startup-fallback')
   const detail = fallback?.querySelector('pre')
   if (detail)
-    detail.textContent = `Lemon New Tab startup failed.\n${message}\nSee console for details.`
+    detail.textContent = `Fulu New Tab startup failed.\n${message}\nSee console for details.`
   fallback?.removeAttribute('hidden')
 }
 

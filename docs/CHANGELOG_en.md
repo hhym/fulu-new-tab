@@ -1,5 +1,15 @@
 # Changelog
 
+## 4.2.1 (2026-12-22) Fulu New Tab
+
+### Changed ⚡️
+
+- Re-skinned as **Fulu New Tab**: extension name, description, about page and in-app copy now use the Fulu branding
+- Redrew the gourd icon (SVG plus every PNG size from 16 to 512, and the favicon)
+- The about and help dialogs now point to this repository's GitHub page and issues instead of the upstream store listings
+- Exported backups now default to `fulu-new-tab-backup.json`
+- The in-browser database and the WebDAV sync directory use their own names so both extensions can coexist; the WebDAV vault ownership marker stays `lemon-new-tab` to keep reading upstream backups
+
 > Translated by AI from Chinese.
 
 ## A fresh page, more possibilities 🍋

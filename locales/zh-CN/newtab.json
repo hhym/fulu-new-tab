@@ -219,8 +219,8 @@
       "title": "缓存在线壁纸失败"
     },
     "welcome": {
-      "message": "感谢安装柠檬起始页！你可以在右下角的设置中自定义你的新标签页。",
-      "title": "欢迎使用柠檬起始页"
+      "message": "感谢安装葫芦新标签！你可以在右下角的设置中自定义你的新标签页。",
+      "title": "欢迎使用葫芦新标签"
     }
   },
   "quickLinks": {
@@ -314,7 +314,7 @@
     "searchEngineNotFound": "未找到搜索引擎",
     "searchFor": "搜索"
   },
-  "sponsor": "这个扩展是我利用业余时间开发的小工具，很开心能帮助到你！如果你喜欢它，不妨给个 Star ⭐ 来支持一下，这对我意义重大。如果有任何想法或建议，也欢迎通过邮箱联系我：redlnn@outlook.com。谢谢你的信任！",
+  "sponsor": "这是一个本地优先的开源新标签页扩展，由 hhym 基于柠檬起始页二次开发与换肤。如果你喜欢它，欢迎到 GitHub 给个 Star ⭐；有问题或建议可以直接提 Issue：https://github.com/hhym/fulu-new-tab/issues 。",
   "time": {
     "afternoon": "下午",
     "dawn": "凌晨",

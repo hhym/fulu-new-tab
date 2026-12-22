@@ -1,27 +1,34 @@
-[![lemon-new-tab](https://socialify.git.ci/redlnn/lemon-new-tab/image?custom_description=A+simple+local+new+tab+extension&description=1&font=Jost&language=1&logo=https%3A%2F%2Fraw.githubusercontent.com%2FRedlnn%2Flemon-new-tab%2Frefs%2Fheads%2Fmaster%2Fassets%2Ficon.svg&owner=1&pattern=Circuit+Board&stargazers=1&theme=Auto)](https://lemon.redlnn.top)
+[![fulu-new-tab](https://socialify.git.ci/hhym/fulu-new-tab/image?custom_description=A+simple+local+new+tab+extension+%28re-skinned%29&description=1&font=Jost&language=1&logo=https%3A%2F%2Fraw.githubusercontent.com%2Fhhym%2Ffulu-new-tab%2Frefs%2Fheads%2Fmaster%2Fassets%2Ficon.svg&owner=1&pattern=Circuit+Board&stargazers=1&theme=Auto)](https://github.com/hhym/fulu-new-tab)
 
 <div align="center">
 
 [Simplified Chinese](README.md) | English\
 [Terms of Service](docs/TERMS_OF_SERVICE_en.md) | [Privacy Policy](docs/PRIVACY_POLICY_en.md) |
-[BiliBili](https://www.bilibili.com/video/BV1iEx46KE8M)
+[Issues](https://github.com/hhym/fulu-new-tab/issues)
 
 </div>
 
 ## Installation
 
-The extension is now available on
-[Chrome Web Store](https://chromewebstore.google.com/detail/bhbpmpflnpnkjanfgbjjhldccbckjohb),
-[Microsoft Edge Add-Ons](https://microsoftedge.microsoft.com/addons/detail/keikkgfgidagjlicckkangkfgnbdjdnh), and
-[Firefox Browser Add-Ons](https://addons.mozilla.org/firefox/addon/lemon-new-tab/).
+This is a personal re-skin and is **not published to any extension store**. Build it with the steps below and load it unpacked:
 
-> You can also clone this repo and build it manually.
+1. Build the extension as described in [Build](#build); the output lands in `.output/chrome-mv3` (or `.output/firefox-mv3`)
+2. In Chrome / Edge open `chrome://extensions`, turn on Developer mode, click "Load unpacked" and pick that folder
+3. In Firefox open `about:debugging#/runtime/this-firefox`, choose "Load Temporary Add-on" and select `.output/firefox-mv3/manifest.json`
+
+## About this repo
+
+This is a personal re-skin of [Lemon New Tab](https://github.com/Redlnn/lemon-new-tab) (AGPL-3.0), published here as **Fulu New Tab**:
+
+- The extension name, description, about page and in-app copy were rewritten, and the icon (SVG plus every PNG size) was redrawn
+- All features and internals are unchanged, so upstream updates stay easy to merge
+- To stay compatible with upstream backups and WebDAV vaults, protocol markers such as the vault `product` field remain `lemon-new-tab`; the in-browser database and sync directory use their own names, so both versions can coexist
 
 ## Features
 
 Make every new tab feel fast, effortless, and enjoyable.
 
-Lemon New Tab is a local-first, open-source browser extension with no additional account required. Your core settings and personalized content stay in your browser, giving you fast loading, a clean interface, and no distracting news feed or ads.
+Fulu New Tab is a local-first, open-source browser extension with no additional account required. Your core settings and personalized content stay in your browser, giving you fast loading, a clean interface, and no distracting news feed or ads.
 
 **🔍 Flexible Search**\
 &emsp;&ensp;Use Bing, Google, Baidu, DuckDuckGo, Yandex, and other search engines. Search suggestions, search history, and custom search engines help you quickly find what you need using a familiar workflow.
@@ -48,7 +55,7 @@ Lemon New Tab is a local-first, open-source browser extension with no additional
 &emsp;&ensp;Import or export extension settings to back up your current data or move it to another device.
 
 **⚛️ Built for Trust**\
-&emsp;&ensp;Lemon New Tab is [open-sourced](#license) under the AGPL-3.0 license and does not actively collect or send private data. It supports Chrome, Edge, and Firefox, providing a consistent experience across browsers.
+&emsp;&ensp;Fulu New Tab is [open-sourced](#license) under the AGPL-3.0 license and does not actively collect or send private data. It supports Chrome, Edge, and Firefox, providing a consistent experience across browsers.
 
 > [!NOTE]\
 > Contributions via PRs are welcome. Issues may not always be implemented.
@@ -68,7 +75,7 @@ Lemon New Tab is a local-first, open-source browser extension with no additional
 |               Edge Mobile                |    ❌     | Unable to replace native new tab |
 | Other Chromium-based<br/>Mobile Browsers |    ❓     |             untested             |
 
-> Lemon Start Page adapts to both landscape and portrait modes,
+> Fulu New Tab adapts to both landscape and portrait modes,
 > but has not been tested or published on mobile browsers, so compatibility is not guaranteed.
 
 ## Preview
@@ -76,12 +83,9 @@ Lemon New Tab is a local-first, open-source browser extension with no additional
 <details>
 <summary>Click to expand screenshots</summary>
 
-![Standard homepage](./preview/1.webp)\
-![Solid-color background homepage](./preview/2.webp)\
-![Homepage with Dock and large clock](./preview/3.webp)\
-![Launchpad](./preview/4.webp)\
-![Search page](./preview/5.webp)\
-![Settings page](./preview/6.webp)
+![Fulu New Tab home page](./preview/1.webp)\
+![Settings page](./preview/2.webp)\
+![About page](./preview/3.webp)
 
 </details>
 
@@ -90,7 +94,7 @@ Lemon New Tab is a local-first, open-source browser extension with no additional
 > [!NOTE]\
 > This extension imitates parts of Lime Start Page's appearance and was developed for personal needs. Many features are missing; PRs are welcome, though issues may not always be implemented.
 
-| Feature                      | Lemon New Tab |    Lime Start Page    |
+| Feature                      | Fulu New Tab |    Lime Start Page    |
 | :--------------------------- | :-----------: | :-------------------: |
 | Most-visited sites           |      ✅       |          ❌           |
 | Search browser bookmarks     |      ✅       |          ❌           |
@@ -141,8 +145,8 @@ This project is built with Vue 3 (TypeScript) + Element Plus.
 #### For Chrome
 
 ```sh
-git clone https://github.com/Redlnn/lemon-new-tab.git
-cd lemon-new-tab
+git clone https://github.com/hhym/fulu-new-tab.git
+cd fulu-new-tab
 pnpm install
 # pnpm dev  # Run development mode, opens in a standalone browser
 # Build
@@ -153,13 +157,23 @@ pnpm zip    # Package Chrome extension
 #### For Firefox
 
 ```sh
-git clone https://github.com/Redlnn/lemon-new-tab.git
-cd lemon-new-tab
+git clone https://github.com/hhym/fulu-new-tab.git
+cd fulu-new-tab
 pnpm install
 # pnpm dev  # Run development mode, opens in a standalone browser
 # Build
 pnpm build:firefox  # Build as (unpacked & unsigned) Firefox extension
 pnpm zip:firefox    # Package Firefox extension
+```
+
+#### If you use Edge
+
+```sh
+git clone https://github.com/hhym/fulu-new-tab.git
+cd fulu-new-tab
+pnpm install
+pnpm build:edge
+pnpm zip:edge
 ```
 
 ## Known Issues
@@ -176,7 +190,8 @@ pnpm zip:firefox    # Package Firefox extension
 
 ## Credits
 
-- [Lime Start Page](https://limestart.cn/): Inspiration for Lemon Start Page.
+- [Lemon New Tab](https://github.com/Redlnn/lemon-new-tab): the upstream project; every feature and implementation in Fulu New Tab comes from it
+- [Lime Start Page](https://limestart.cn/): layout and animation inspiration for the upstream project.
   Layout, animations, and some CSS were referenced.
 - [Light Tab Page](https://github.com/Devifish/light-tab-page):
   Source of custom wallpaper storage implementation.
