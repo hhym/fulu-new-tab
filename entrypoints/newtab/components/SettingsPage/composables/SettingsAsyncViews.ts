@@ -8,6 +8,7 @@ import ColorLensOutlined from '~icons/ic/outline-color-lens'
 import ApiRound from '~icons/ic/round-api'
 import BookmarkBorderRound from '~icons/ic/round-bookmark-border'
 import CloudSyncRound from '~icons/ic/round-cloud-sync'
+import WeatherRound from '~icons/ic/round-wb-sunny'
 import DashboardOutlined from '~icons/ic/round-dashboard'
 import FormatQuoteRound from '~icons/ic/round-format-quote'
 
@@ -58,6 +59,11 @@ export const SETTINGS_PAGES = {
     FormatQuoteRound,
     'yiyan.title',
     defineAsyncComponent(() => import('../Settings/YiyanSettings.vue')),
+  ),
+  weather: page(
+    WeatherRound,
+    'weather.title',
+    defineAsyncComponent(() => import('../Settings/WeatherSettings.vue')),
   ),
   performance: page(
     ApiRound,

@@ -607,6 +607,16 @@
     "title": "Tema"
   },
   "title": "Ayarlar",
+  "weather": {
+    "title": "Hava durumu",
+    "description": "Saatin altında güncel hava durumunu ve 3 günlük tahmini göster",
+    "changeCity": "Şehri değiştir",
+    "currentCity": "Geçerli şehir",
+    "unit": "Birim",
+    "showForecast": "Sonraki 3 günü göster",
+    "provider": "Veri kaynağı",
+    "providerName": "Open-Meteo (anahtarsız, 10 dakika önbellek)"
+  },
   "webdavSync": {
     "conflicts": {
       "batch": {

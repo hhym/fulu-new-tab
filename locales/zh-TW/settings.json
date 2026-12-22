@@ -607,6 +607,16 @@
     "title": "主題"
   },
   "title": "設定",
+  "weather": {
+    "title": "天氣",
+    "description": "在時鐘下方顯示目前天氣與未來三天預報",
+    "changeCity": "修改城市",
+    "currentCity": "目前城市",
+    "unit": "溫度單位",
+    "showForecast": "顯示未來三天",
+    "provider": "資料來源",
+    "providerName": "Open-Meteo（免金鑰，10 分鐘快取）"
+  },
   "webdavSync": {
     "conflicts": {
       "batch": {

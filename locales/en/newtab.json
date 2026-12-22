@@ -108,6 +108,13 @@
       "title": "Launchpad"
     }
   },
+  "menu": {
+    "about": "About",
+    "backgroundPreference": "Background Preference",
+    "help": "Help / Feedback",
+    "searchEnginePreference": "Search Engine Preference",
+    "sponsor": "Sponsor"
+  },
   "note": {
     "snapshotTooLarge": "Unable to save: the complete backup or sync snapshot exceeds 10 MiB. Reduce notes, custom icons, or other data; your draft is preserved.",
     "saveFailed": "Unable to save the note. Your changes are still in the editor.",
@@ -135,13 +142,6 @@
     "unpin": "Unpin",
     "unsaved": "Save changes before leaving?",
     "untitled": "Untitled note"
-  },
-  "menu": {
-    "about": "About",
-    "backgroundPreference": "Background Preference",
-    "help": "Help / Feedback",
-    "searchEnginePreference": "Search Engine Preference",
-    "sponsor": "Sponsor"
   },
   "notification": {
     "bing": {
@@ -326,6 +326,48 @@
     "noon": ""
   },
   "title": "New Tab",
+  "weather": {
+    "settingsTitle": "Weather settings",
+    "openSettings": "Open weather settings",
+    "loading": "Loading weather…",
+    "failed": "Weather unavailable",
+    "city": "City",
+    "cityPlaceholder": "Search a city, e.g. Hangzhou",
+    "noResult": "No matching city",
+    "searching": "Searching…",
+    "unit": "Unit",
+    "unitCelsius": "Celsius °C",
+    "unitFahrenheit": "Fahrenheit °F",
+    "showForecast": "Show next 3 days",
+    "enabled": "Show weather card",
+    "feelsLike": "Feels like",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "updatedAt": "Updated",
+    "sourceNote": "Data from Open-Meteo, cached for 10 minutes",
+    "refresh": "Refresh",
+    "tomorrow": "Tomorrow",
+    "dayAfter": "Day after",
+    "desc": {
+      "clear": "Clear",
+      "partly": "Partly cloudy",
+      "overcast": "Overcast",
+      "fog": "Fog",
+      "rain": "Rain",
+      "snow": "Snow",
+      "thunder": "Thunderstorm"
+    },
+    "dir": {
+      "n": "N",
+      "ne": "NE",
+      "e": "E",
+      "se": "SE",
+      "s": "S",
+      "sw": "SW",
+      "w": "W",
+      "nw": "NW"
+    }
+  },
   "yiyan": {
     "copied": "Copied to clipboard"
   }

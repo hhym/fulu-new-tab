@@ -36,6 +36,8 @@ const baseManifest = {
     'https://suggestqueries.google.com/', // Google 搜索建议
     'https://v2.jinrishici.com/', // 今日诗词 API
     'https://v1.hitokoto.cn/', // 一言 API
+    'https://api.open-meteo.com/', // 天气实况与预报
+    'https://geocoding-api.open-meteo.com/', // 天气城市搜索
   ],
 }
 

@@ -21,6 +21,7 @@ import Clock from './components/Clock.vue'
 import Dock from './components/QuickLinks/Dock.vue'
 import QuickLinks from './components/QuickLinks/index.vue'
 import SearchBox from './components/SearchBox/index.vue'
+import Weather from './components/Weather/index.vue'
 import YiYan from './components/YiYan.vue'
 import { APP_DIALOGS, createAppDialogs } from './composables/appDialogs'
 import { useAppNotifications } from './composables/useAppNotifications'
@@ -230,6 +231,7 @@ function toggleMinimalMode() {
       @dblclick.self="toggleMinimalMode"
     >
       <clock v-if="settings.clock.enabled" @contextmenu.stop />
+      <weather @contextmenu.stop />
       <div
         class="app__content"
         :style="contentStyle"

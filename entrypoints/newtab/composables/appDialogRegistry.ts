@@ -15,6 +15,7 @@ export const appDialogComponents = {
   bookmark: defineAsyncComponent(() => import('../components/Bookmark/index.vue')),
   note: defineAsyncComponent(() => import('../components/Note/index.vue')),
   builtinApps: defineAsyncComponent(() => import('../components/BuiltinAppsDialog.vue')),
+  weather: defineAsyncComponent(() => import('../components/Weather/WeatherDialog.vue')),
 } satisfies Record<SimpleDialogName, Component>
 export const AddQuickLinkDialog = defineAsyncComponent(
   () => import('../components/QuickLinks/components/AddQuickLinkDialog.vue'),

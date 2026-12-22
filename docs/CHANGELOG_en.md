@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.3.0 (2026-12-22) Fulu New Tab
+
+### Features ✨
+
+- Added a weather card below the clock: current temperature, condition and a 3-day range; click to open weather settings
+- Weather settings support city search (Open-Meteo geocoding), 20 quick Chinese cities, Celsius/Fahrenheit and hiding the 3-day outlook
+- New "Weather" section in settings to enable the card, switch city and unit
+
 ## 4.2.3 (2026-12-22) Fulu New Tab
 
 ### Fixed 🐛

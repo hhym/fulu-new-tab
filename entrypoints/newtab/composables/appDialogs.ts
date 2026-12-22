@@ -15,6 +15,7 @@ type DialogRequests = {
   bookmark: undefined
   note: undefined
   builtinApps: undefined
+  weather: undefined
   quickLink: QuickLinkDialogRequest
 }
 export type AppDialogName = keyof DialogRequests

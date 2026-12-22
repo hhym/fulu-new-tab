@@ -607,6 +607,16 @@
     "title": "Theme"
   },
   "title": "Settings",
+  "weather": {
+    "title": "Weather",
+    "description": "Show current weather and a 3-day outlook below the clock",
+    "changeCity": "Change city",
+    "currentCity": "Current city",
+    "unit": "Unit",
+    "showForecast": "Show next 3 days",
+    "provider": "Data source",
+    "providerName": "Open-Meteo (no key, 10-minute cache)"
+  },
   "webdavSync": {
     "conflicts": {
       "batch": {

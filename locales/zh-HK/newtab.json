@@ -108,6 +108,13 @@
       "title": "啟動台"
     }
   },
+  "menu": {
+    "about": "關於",
+    "backgroundPreference": "背景偏好設定",
+    "help": "幫助與反饋",
+    "searchEnginePreference": "搜尋引擎偏好",
+    "sponsor": "支持我們"
+  },
   "note": {
     "snapshotTooLarge": "無法儲存：完整備份或同步快照超過 10 MiB。請減少便簽、自訂圖示或其他資料，草稿已保留。",
     "saveFailed": "無法儲存便簽，編輯內容已保留。",
@@ -135,13 +142,6 @@
     "unpin": "取消置頂",
     "unsaved": "離開前儲存修改嗎？",
     "untitled": "無標題便簽"
-  },
-  "menu": {
-    "about": "關於",
-    "backgroundPreference": "背景偏好設定",
-    "help": "幫助與反饋",
-    "searchEnginePreference": "搜尋引擎偏好",
-    "sponsor": "支持我們"
   },
   "notification": {
     "bing": {
@@ -326,6 +326,48 @@
     "noon": "中午"
   },
   "title": "新分頁",
+  "weather": {
+    "settingsTitle": "天氣設定",
+    "openSettings": "開啟天氣設定",
+    "loading": "正在取得天氣…",
+    "failed": "天氣取得失敗",
+    "city": "城市",
+    "cityPlaceholder": "搜尋城市，例如「杭州」",
+    "noResult": "找不到相符的城市",
+    "searching": "搜尋中…",
+    "unit": "溫度單位",
+    "unitCelsius": "攝氏度 °C",
+    "unitFahrenheit": "華氏度 °F",
+    "showForecast": "顯示未來三日",
+    "enabled": "顯示天氣卡片",
+    "feelsLike": "體感",
+    "humidity": "濕度",
+    "wind": "風",
+    "updatedAt": "更新於",
+    "sourceNote": "資料來自 Open-Meteo，快取 10 分鐘",
+    "refresh": "重新整理",
+    "tomorrow": "明日",
+    "dayAfter": "後日",
+    "desc": {
+      "clear": "晴",
+      "partly": "多雲",
+      "overcast": "陰",
+      "fog": "霧",
+      "rain": "雨",
+      "snow": "雪",
+      "thunder": "雷雨"
+    },
+    "dir": {
+      "n": "北",
+      "ne": "東北",
+      "e": "東",
+      "se": "東南",
+      "s": "南",
+      "sw": "西南",
+      "w": "西",
+      "nw": "西北"
+    }
+  },
   "yiyan": {
     "copied": "已複製至剪貼板"
   }

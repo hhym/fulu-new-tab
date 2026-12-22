@@ -108,6 +108,13 @@
       "title": "Başlatıcı"
     }
   },
+  "menu": {
+    "about": "Hakkında",
+    "backgroundPreference": "Arka Plan Tercihi",
+    "help": "Yardım / Geri Bildirim",
+    "searchEnginePreference": "Arama Motoru Tercihi",
+    "sponsor": "Destekçi"
+  },
   "note": {
     "snapshotTooLarge": "Kaydedilemiyor: tüm yedekleme veya eşitleme verileri 10 MiB sınırını aşıyor. Notları, özel simgeleri veya diğer verileri azaltın; taslağınız korunuyor.",
     "saveFailed": "Not kaydedilemedi. Değişiklikleriniz düzenleyicide korunuyor.",
@@ -135,13 +142,6 @@
     "unpin": "Sabitlemeyi kaldır",
     "unsaved": "Ayrılmadan önce değişiklikler kaydedilsin mi?",
     "untitled": "Başlıksız not"
-  },
-  "menu": {
-    "about": "Hakkında",
-    "backgroundPreference": "Arka Plan Tercihi",
-    "help": "Yardım / Geri Bildirim",
-    "searchEnginePreference": "Arama Motoru Tercihi",
-    "sponsor": "Destekçi"
   },
   "notification": {
     "bing": {
@@ -326,6 +326,48 @@
     "noon": ""
   },
   "title": "Yeni Sekme",
+  "weather": {
+    "settingsTitle": "Hava durumu ayarları",
+    "openSettings": "Hava durumu ayarlarını aç",
+    "loading": "Hava durumu yükleniyor…",
+    "failed": "Hava durumu alınamadı",
+    "city": "Şehir",
+    "cityPlaceholder": "Şehir ara, ör. Hangzhou",
+    "noResult": "Eşleşen şehir yok",
+    "searching": "Aranıyor…",
+    "unit": "Birim",
+    "unitCelsius": "Santigrat °C",
+    "unitFahrenheit": "Fahrenheit °F",
+    "showForecast": "Sonraki 3 günü göster",
+    "enabled": "Hava durumu kartını göster",
+    "feelsLike": "Hissedilen",
+    "humidity": "Nem",
+    "wind": "Rüzgar",
+    "updatedAt": "Güncellendi",
+    "sourceNote": "Veriler Open-Meteo’dan, 10 dakika önbelleklenir",
+    "refresh": "Yenile",
+    "tomorrow": "Yarın",
+    "dayAfter": "Ertesi gün",
+    "desc": {
+      "clear": "Açık",
+      "partly": "Parçalı bulutlu",
+      "overcast": "Kapalı",
+      "fog": "Sis",
+      "rain": "Yağmur",
+      "snow": "Kar",
+      "thunder": "Gök gürültülü"
+    },
+    "dir": {
+      "n": "K",
+      "ne": "KD",
+      "e": "D",
+      "se": "GD",
+      "s": "G",
+      "sw": "GB",
+      "w": "B",
+      "nw": "KB"
+    }
+  },
   "yiyan": {
     "copied": "Panoya kopyalandı"
   }
