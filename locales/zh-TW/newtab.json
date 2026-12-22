@@ -59,7 +59,8 @@
     "hidden": "已隱藏應用程式入口",
     "note": "便箋",
     "remove": "移除",
-    "title": "內建應用程式管理"
+    "title": "內建應用程式管理",
+    "recorder": "復古開盤錄音機"
   },
   "changelog": {
     "hideMajor": "版本升級時不彈出",

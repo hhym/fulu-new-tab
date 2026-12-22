@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useTranslation } from 'i18next-vue'
 
-import { builtInApps, resolveBuiltInAppId } from '@/shared/builtinApps'
+import { builtInApps, resolveBuiltInAppId, type BuiltInAppId } from '@/shared/builtinApps'
 import { useQuickLinksStore } from '@/shared/quickLinks'
 
 import BaseDialog from './BaseDialog.vue'
@@ -9,10 +9,13 @@ import BaseDialog from './BaseDialog.vue'
 const opened = defineModel<boolean>({ required: true })
 const { t } = useTranslation('newtab')
 const store = useQuickLinksStore()
-const hasNote = computed(() => store.items.some((item) => resolveBuiltInAppId(item) === 'note'))
+const apps = Object.values(builtInApps)
 
-async function toggleNote() {
-  await store.setBuiltInAppEnabled('note', !hasNote.value)
+const isAdded = (id: BuiltInAppId) =>
+  store.items.some((item) => resolveBuiltInAppId(item) === id)
+
+async function toggleApp(id: BuiltInAppId) {
+  await store.setBuiltInAppEnabled(id, !isAdded(id))
 }
 </script>
 
@@ -24,13 +27,17 @@ async function toggleNote() {
     container-class="builtin-apps-dialog"
   >
     <div class="builtin-apps-grid">
-      <div class="builtin-app-card">
-        <el-icon :size="60" :alt="t('builtinApps.note')">
-          <img :src="builtInApps.note.iconUrl" />
+      <div v-for="app in apps" :key="app.id" class="builtin-app-card">
+        <el-icon :size="60" :alt="t(app.titleKey)">
+          <img :src="app.iconUrl" />
         </el-icon>
-        <strong>{{ t('builtinApps.note') }}</strong>
-        <el-button :type="hasNote ? 'danger' : 'primary'" plain @click="toggleNote">
-          {{ t(hasNote ? 'builtinApps.remove' : 'builtinApps.add') }}
+        <strong>{{ t(app.titleKey) }}</strong>
+        <el-button
+          :type="isAdded(app.id) ? 'danger' : 'primary'"
+          plain
+          @click="toggleApp(app.id)"
+        >
+          {{ t(isAdded(app.id) ? 'builtinApps.remove' : 'builtinApps.add') }}
         </el-button>
       </div>
     </div>

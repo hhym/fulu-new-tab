@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { resolveBuiltInAppId } from '@/shared/builtinApps'
+import { isDialogBuiltInApp, openBuiltInAppPage, resolveBuiltInAppId } from '@/shared/builtinApps'
 
 import { useAppDialogs } from '@newtab/composables/appDialogs'
 import { isValidUrl } from '@newtab/shared/utils'
@@ -27,7 +27,8 @@ function open(event: MouseEvent) {
   const app = resolveBuiltInAppId(props.item)
   if (app) {
     event.preventDefault()
-    dialogs.open(app)
+    if (isDialogBuiltInApp(app)) dialogs.open(app)
+    else openBuiltInAppPage(app)
   }
 }
 </script>

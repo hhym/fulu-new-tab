@@ -21,7 +21,7 @@ import AddRound from '~icons/ic/round-add'
 import DeleteRound from '~icons/ic/round-delete'
 import SettingsRound from '~icons/ic/round-settings'
 
-import { resolveBuiltInAppId } from '@/shared/builtinApps'
+import { isDialogBuiltInApp, openBuiltInAppPage, resolveBuiltInAppId } from '@/shared/builtinApps'
 import {
   DEFAULT_QUICK_LINK_GROUP_ID,
   useQuickLinksStore,
@@ -104,7 +104,8 @@ function openLaunchpadItem(event: MouseEvent, item: QuickLinkViewItem) {
   const appId = resolveBuiltInAppId(item)
   if (!appId) return
   event.preventDefault()
-  dialogs.open(appId)
+  if (isDialogBuiltInApp(appId)) dialogs.open(appId)
+  else openBuiltInAppPage(appId)
 }
 const quickLinksBlurEnabled = computed(
   () =>

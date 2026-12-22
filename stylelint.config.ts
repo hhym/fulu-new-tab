@@ -1,4 +1,6 @@
 export default {
+  // 内置应用页面为独立分发的单文件页面，保留其原始样式不做风格约束
+  ignoreFiles: ['public/apps/**'],
   plugins: ['stylelint-scss', 'stylelint-order'],
   /* 继承某些已有的规则 */
   extends: [

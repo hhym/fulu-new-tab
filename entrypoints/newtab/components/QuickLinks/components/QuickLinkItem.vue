@@ -3,7 +3,7 @@ import { OnLongPress } from '@vueuse/components'
 
 import Pin12Regular from '~icons/fluent/pin-12-regular'
 
-import { resolveBuiltInAppId } from '@/shared/builtinApps'
+import { isDialogBuiltInApp, openBuiltInAppPage, resolveBuiltInAppId } from '@/shared/builtinApps'
 
 import { useAppDialogs } from '@newtab/composables/appDialogs'
 import { isTouchEvent } from '@newtab/shared/touch'
@@ -47,9 +47,11 @@ function openLink(event: MouseEvent) {
     emit('edit', event, props.item.id)
     return
   }
-  if (!appId.value) return
+  const id = appId.value
+  if (!id) return
   event.preventDefault()
-  dialogs.open(appId.value)
+  if (isDialogBuiltInApp(id)) dialogs.open(id)
+  else openBuiltInAppPage(id)
 }
 
 function openFocusedLink(event: KeyboardEvent) {

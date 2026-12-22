@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.2.2 (2026-12-22) Fulu New Tab
+
+### Features ✨
+
+- New built-in app **Vintage Reel Recorder**: add it to quick links from *Settings → Built-in apps* with one click; it opens the full reel-to-reel deck (tape library, recording, all parsing stays local) in a new tab
+
+> Translated by AI from Chinese.
+
 ## 4.2.1 (2026-12-22) Fulu New Tab
 
 ### Changed ⚡️

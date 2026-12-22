@@ -16,7 +16,12 @@ import { useTranslation } from 'i18next-vue'
 import Apps24Regular from '~icons/fluent/apps-24-regular'
 import AddRound from '~icons/ic/round-add'
 
-import { resolveBuiltInAppId, type BuiltInAppId } from '@/shared/builtinApps'
+import {
+  isDialogBuiltInApp,
+  openBuiltInAppPage,
+  resolveBuiltInAppId,
+  type BuiltInAppId,
+} from '@/shared/builtinApps'
 import { DEFAULT_QUICK_LINK_GROUP_ID, useQuickLinksStore } from '@/shared/quickLinks'
 import { useSettingsStore } from '@/shared/settings'
 
@@ -52,7 +57,8 @@ function openBuiltInItem(event: MouseEvent, item: { url: string; appId?: BuiltIn
   const appId = resolveBuiltInAppId(item)
   if (!appId) return
   event.preventDefault()
-  dialogs.open(appId)
+  if (isDialogBuiltInApp(appId)) dialogs.open(appId)
+  else openBuiltInAppPage(appId)
 }
 
 const perf = usePerfClasses(() => settings.perf.quickLinks)
