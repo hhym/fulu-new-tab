@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.1 (2026-12-22) Fulu New Tab
+
+### Features ✨
+
+- New built-in app "Fortune Sticks · Card Draw": draw a lot from a canister with a card reveal, addable as a new tab entry from Built-in Apps
+
 ## 4.3.0 (2026-12-22) Fulu New Tab
 
 ### Features ✨

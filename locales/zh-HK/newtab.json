@@ -60,7 +60,8 @@
     "note": "便簽",
     "remove": "移除",
     "title": "內置應用管理",
-    "recorder": "復古開盤錄音機"
+    "recorder": "復古開盤錄音機",
+    "lingqian": "靈籤 · 卡片抽籤"
   },
   "changelog": {
     "hideMajor": "版本升級時不彈出",

@@ -60,7 +60,8 @@
     "note": "Note",
     "remove": "Remove",
     "title": "Built-in apps",
-    "recorder": "Vintage Reel Recorder"
+    "recorder": "Vintage Reel Recorder",
+    "lingqian": "Fortune Sticks · Card Draw"
   },
   "changelog": {
     "hideMajor": "Don't open the changelog on version upgrades",
