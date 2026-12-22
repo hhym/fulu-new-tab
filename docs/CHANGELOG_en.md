@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.2.3 (2026-12-22) Fulu New Tab
+
+### Fixed 🐛
+
+- Fixed the **Vintage Reel Recorder** built-in app failing to load music or play anything inside the extension: its script was inlined in the HTML and blocked by the extension page CSP (`script-src 'self'`). Moved to a standalone `recorder.js`; importing a folder and playback now work.
+
+> Translated by AI from Chinese.
+
 ## 4.2.2 (2026-12-22) Fulu New Tab
 
 ### Features ✨
