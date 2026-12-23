@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.5 (2026-12-23) Fulu New Tab
+
+### Features ✨
+
+- Four bundled wallpapers (Sun Wukong motion art, the Farewell Dinner, Golden Light Mantra, Black Myth Wukong): imported into the local wallpaper library on first launch and switched to randomized local wallpaper rotation; switch or delete them anytime in Background preferences
+
 ## 4.3.2 (2026-12-23) Fulu New Tab
 
 ### Features ✨
@@ -16,7 +22,7 @@
 
 - Fixed Chinese numerals for lot numbers of 100+, e.g. lot 116 now reads "一百一十六"
 
- (2026-12-23) Fulu New Tab
+## 4.3.3 (2026-12-23) Fulu New Tab
 
 ### Features ✨
 
