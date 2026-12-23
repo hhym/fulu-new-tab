@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.2 (2026-12-23) Fulu New Tab
+
+### Features ✨
+
+- Four bundled wallpapers (Sun Wukong motion art, the Farewell Dinner, Golden Light Mantra, Black Myth Wukong): imported into the local wallpaper library on first launch and switched to randomized local wallpaper rotation; switch or delete them anytime in Background preferences
+
 ## 4.3.4 (2026-12-23) Fulu New Tab
 
 ### Features ✨

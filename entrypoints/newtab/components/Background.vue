@@ -29,6 +29,7 @@ import {
   useLocalWallpaperStore,
   prepareWallpaper,
 } from '@newtab/shared/wallpaper'
+import { seedBuiltinWallpapers } from '@newtab/shared/wallpaper/builtin'
 import { useDynamicSelection } from '@newtab/shared/wallpaper/dynamic/selection'
 import { useDynamicWallpaperNightTheme } from '@newtab/shared/wallpaper/dynamic/useDynamicWallpaperTheme'
 
@@ -552,6 +553,8 @@ function handleDynamicError(type: DynamicBgType) {
 watch(backgroundSource, () => void requestBackgroundUpdate())
 
 onMounted(async () => {
+  // 首次启动时把随扩展内置的壁纸写入本地壁纸库（只在尚未播种时执行一次）。
+  await seedBuiltinWallpapers()
   await requestBackgroundUpdate()
 })
 
