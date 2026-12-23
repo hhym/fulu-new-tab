@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.6 (2026-12-23) Fulu New Tab
+
+### Features ✨
+
+- The Lingqian built-in app's first tube card is now the built-in Bixia Yuanjun lot set (Mount Miaofeng, 100 lots with explanation / hexagram / addendum), replacing the former external link card; the tube now holds 64 sets / 4542 lots
+
 ## 4.3.5 (2026-12-23) Fulu New Tab
 
 ### Features ✨
