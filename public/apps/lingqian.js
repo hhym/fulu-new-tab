@@ -269,7 +269,7 @@
     var bc = el('brandCount');
     if(bc) bc.textContent = 'LING QIAN · ' + n + ' 套 · ' + tot + ' 签';
     var sub = el('drawSub');
-    if(sub) sub.textContent = '六十二套灵签 · ' + tot + ' 签合为一筒';
+    if(sub) sub.textContent = n + ' 套灵签 · ' + tot + ' 签合为一筒';
     var bq = el('btnBrowse');
     if(bq) bq.textContent = '按签种浏览 · ' + n + ' 套';
   })();

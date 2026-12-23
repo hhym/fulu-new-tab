@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.3 (2026-12-23) Fulu New Tab
+
+### Features ✨
+
+- Built-in "Fortune Sticks" adds Qingzhen Temple lots (100 lots from myfate.ai) with poem, grade, allusion story and 13 category readings; the canister now holds 63 sets / 4442 lots
+
 ## 4.3.2 (2026-12-23) Fulu New Tab
 
 ### Features ✨
