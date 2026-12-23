@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.3.2 (2026-12-23) Fulu New Tab
+
+### Features ✨
+
+- Built-in "Fortune Sticks" app now uses a single canister: 62 sets / 4342 lots merged into one draw, each result tagged with its source set; the set wall moved to a secondary page
+- Shake with Space / Enter, and jump from a result back to the set it came from
+
 ## 4.3.1 (2026-12-22) Fulu New Tab
 
 ### Features ✨
