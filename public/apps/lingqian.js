@@ -8,9 +8,12 @@
   function cnNum(n){
     if(n<=10) return CN[n];
     if(n<20) return '十'+(n%10?CN[n%10]:'');
-    var t=Math.floor(n/10), r=n%10;
-    var head = (t<=10?CN[t]:cnNum(t))+'十';
-    return head + (r?CN[r]:'');
+    if(n<100){ var t=Math.floor(n/10), r=n%10; return CN[t]+'十'+(r?CN[r]:''); }
+    var h=Math.floor(n/100), rest=n%100;
+    if(!rest) return CN[h]+'百';
+    if(rest<10) return CN[h]+'百零'+CN[rest];
+    if(rest<20) return CN[h]+'百一十'+(rest%10?CN[rest%10]:'');
+    return CN[h]+'百'+cnNum(rest);
   }
 
   /* ---------- 首页：摇签筒 ---------- */

@@ -1,6 +1,16 @@
 # Changelog
 
-## 4.3.3 (2026-12-23) Fulu New Tab
+## 4.3.4 (2026-12-23) Fulu New Tab
+
+### Features ✨
+
+- Fortune Sticks now includes the 51chouqian category commentary for the 120 Ruyi (Futian Guangsheng) lots
+
+### Fixes 🐛
+
+- Fixed Chinese numerals for lot numbers of 100+, e.g. lot 116 now reads "一百一十六"
+
+ (2026-12-23) Fulu New Tab
 
 ### Features ✨
 
