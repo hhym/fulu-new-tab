@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.3.7 (2026-12-24) Fulu New Tab
+
+### Features ✨
+
+- Built-in app "Guanyin Oracle · Five Coins" updated to the upstream revision: new "Five Great Emperors' coins" set (Qin Banliang, Han Wuzhu, Kaiyuan Tongbao, Songyuan Tongbao, Yongle Tongbao — each of the five coin positions draws one dynasty), coin-picker row now shows thumbnails and is more compact
+- The "lot index" link in the Guanyin app header now opens the built-in Lingqian app (/apps/lingqian.html); the footer restores the collation-doc and GitHub repository links
+
 ## 4.3.6 (2026-12-24) Fulu New Tab
 
 ### Features ✨

@@ -111,14 +111,15 @@ header p span.w{display:inline-block}
 }
 .slip span{transform:translateY(-1px)}
 
-.skins{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:2px 0 14px}
+.skins{display:flex;align-items:center;justify-content:center;gap:5px;flex-wrap:wrap;margin:2px 0 14px}
 .skins .lab{font-size:11.5px;letter-spacing:2px;color:var(--gold);margin-right:2px}
 .skins button{
-  display:flex;align-items:center;gap:6px;padding:4px 10px 4px 5px;border-radius:999px;cursor:pointer;
+  display:flex;align-items:center;gap:5px;padding:3px 9px 3px 4px;border-radius:999px;cursor:pointer;
   border:1px solid var(--line);background:rgba(255,255,255,.6);color:var(--ink-2);
-  font:inherit;font-size:12px;letter-spacing:1px;transition:.16s;
+  font:inherit;font-size:11.5px;letter-spacing:.5px;transition:.16s;white-space:nowrap;
 }
-.skins button img{width:22px;height:22px;border-radius:50%;display:block}
+.skins button img{height:20px;width:auto;border-radius:50%;display:block}
+.skins button img.strip{border-radius:3px}
 .skins button:hover{background:#fff;border-color:#c9b28c}
 .skins button[aria-pressed="true"]{border-color:var(--red);color:var(--red);background:#fff;box-shadow:0 2px 8px rgba(156,43,35,.12)}
 .coinname{margin:-2px 0 18px;text-align:center;font-size:11.5px;letter-spacing:1px;color:#948871}
@@ -222,7 +223,7 @@ footer a{color:var(--red);text-decoration:none;border-bottom:1px dotted var(--re
     </div>
     <div class="toolbar">
       <label class="switch"><input type="checkbox" id="zhToggle"> 原文</label>
-      <span style="color:#a2988a;border-bottom:1px dotted #d7c6a3;cursor:default" title="离线版只用本页；签谱页请另行取用">签谱</span>
+      <a href="/apps/lingqian.html">签谱</a>
     </div>
   </header>
 
@@ -278,8 +279,8 @@ footer a{color:var(--red);text-decoration:none;border-bottom:1px dotted var(--re
   <footer>
     本页只做文献整理与民俗研究，不提供占卜服务，亦不代表任何宫观立场。<br>
     卦辞、断曰据《观世音菩萨感应灵课》灵岩山寺藏 1946 年手录本（妙法电子书坊 2012 年排印）逐课照录；<br>
-    异文校记见每课「校记」；版本源流见《版本校勘》第七节，仓库 github.com/hhym/guanyinlingqian（离线版不设外跳）。
-  <span style="display:block;margin-top:8px;color:#a2988a">离线版 · 单文件自足，断网可摇；数据与校记全部内嵌，不读外部字体、图片与脚本。</span>
+    异文校记见每课「校记」，版本源流见 <a href="https://github.com/hhym/guanyinlingqian/blob/main/docs/%E7%89%88%E6%9C%AC%E6%A0%A1%E5%8B%98.md" target="_blank" rel="noopener">版本校勘</a>　·　
+    <a href="https://github.com/hhym/guanyinlingqian" target="_blank" rel="noopener">GitHub 仓库</a>
   </footer>
 </div>
 
