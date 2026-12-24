@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.6 (2026-12-24) Fulu New Tab
+
+### Features ✨
+
+- New built-in app "Guanyin Oracle · Five Coins": shake five Kaiyuan coins (inscribed face = solid, blank = hollow) to cast a hexagram in sequence; includes the 32 responsive lots with oracle text, judgement and editorial collation notes, fully offline
+
 ## 4.3.6 (2026-12-23) Fulu New Tab
 
 ### Features ✨

@@ -3,6 +3,7 @@ import { browser, type PublicPath } from 'wxt/browser'
 import noteIconUrl from '@newtab/assets/note.svg?url&no-inline'
 import recorderIconUrl from '@newtab/assets/recorder.svg?url&no-inline'
 import lingqianIconUrl from '@newtab/assets/lingqian.svg?url&no-inline'
+import guanyinIconUrl from '@newtab/assets/guanyin.svg?url&no-inline'
 
 export const BUILT_IN_APP_URL_PREFIX = 'lemon-new-tab://app/'
 
@@ -25,6 +26,13 @@ export const builtInApps = {
     iconUrl: lingqianIconUrl,
     /** 页面型应用：灵签 · 卡片抽签 */
     page: '/apps/lingqian.html' as PublicPath,
+  },
+  guanyin: {
+    id: 'guanyin',
+    titleKey: 'builtinApps.guanyin',
+    iconUrl: guanyinIconUrl,
+    /** 页面型应用：观音灵课 · 五钱掷卦 */
+    page: '/apps/guanyin.html' as PublicPath,
   },
 } as const
 

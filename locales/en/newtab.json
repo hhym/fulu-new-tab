@@ -61,7 +61,8 @@
     "remove": "Remove",
     "title": "Built-in apps",
     "recorder": "Vintage Reel Recorder",
-    "lingqian": "Fortune Sticks · Card Draw"
+    "lingqian": "Fortune Sticks · Card Draw",
+    "guanyin": "Guanyin Oracle · Five Coins"
   },
   "changelog": {
     "hideMajor": "Don't open the changelog on version upgrades",

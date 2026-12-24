@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>觀音靈課 · 五錢擲卦（三十二感應課）</title>
+<meta name="description" content="观音灵课三十二卦单页：五枚开元通宝摇卦，字为实圈、幕为空圈，依五钱次第成卦。含卦辞、断曰与版本校记。">
+<style>
+:root{
+  --paper:#f5eee1; --paper-2:#efe6d5; --ink:#2a2622; --ink-2:#5f574c;
+  --red:#9c2b23; --red-2:#b8412f; --line:#d8c9ae; --gold:#8a6d3b;
+  --bronze-1:#e3c185; --bronze-2:#c49a58; --bronze-3:#9c7440; --bronze-4:#6f5026;
+  --shadow:0 2px 0 rgba(0,0,0,.03), 0 10px 26px rgba(80,60,30,.08);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",STSong,"SimSun",serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 600px at 12% -12%, #fffaf0 0%, rgba(255,250,240,0) 60%),
+    radial-gradient(900px 520px at 108% 6%, #f7efe0 0%, rgba(247,239,224,0) 58%),
+    var(--paper);
+  min-height:100vh; -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:680px;margin:0 auto;padding:20px 16px 60px}
+
+/* ---------- 页头 ---------- */
+header.top{display:flex;align-items:center;gap:13px;padding:4px 0 15px;border-bottom:1px solid var(--line)}
+.seal{
+  flex:0 0 auto;width:46px;height:46px;border-radius:6px;background:var(--red);
+  color:#fff2e8;display:grid;place-items:center;font-size:15px;line-height:1.05;
+  letter-spacing:1px;writing-mode:vertical-rl;text-orientation:upright;
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.18);
+}
+.titles{min-width:0}
+.titles h1{margin:0;font-size:20px;letter-spacing:3px;font-weight:600}
+.titles p{margin:4px 0 0;font-size:11.5px;color:var(--ink-2);letter-spacing:.3px;line-height:1.6}
+.toolbar{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:12px;color:var(--ink-2);white-space:nowrap}
+.switch{display:inline-flex;align-items:center;gap:5px;cursor:pointer;user-select:none}
+.switch input{accent-color:var(--red)}
+.toolbar a{color:var(--red);text-decoration:none;border-bottom:1px dotted var(--red)}
+
+/* ---------- 页签 ---------- */
+nav.tabs{display:flex;gap:6px;margin:16px 0 18px;flex-wrap:wrap}
+nav.tabs button{
+  font:inherit;font-size:13.5px;letter-spacing:2px;padding:7px 15px;border-radius:999px;
+  border:1px solid var(--line);background:rgba(255,255,255,.5);color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+nav.tabs button:hover{background:#fff}
+nav.tabs button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff6ec}
+.view[hidden]{display:none}
+
+/* ---------- 仪轨 ---------- */
+.rite{border:1px solid var(--line);border-radius:10px;background:rgba(255,255,255,.5);padding:0 14px;margin:0 0 18px}
+.rite summary{cursor:pointer;font-size:13px;letter-spacing:1px;padding:11px 0;color:var(--ink-2);list-style:none;display:flex;align-items:center;gap:8px}
+.rite summary::-webkit-details-marker{display:none}
+.rite summary::after{content:"﹀";margin-left:auto;font-size:11px;color:var(--gold);transition:.2s}
+.rite[open] summary::after{transform:rotate(180deg)}
+.rite ol{margin:0 0 13px;padding-left:1.4em;font-size:12.5px;line-height:1.95;color:var(--ink-2)}
+.rite ol b{color:var(--ink);font-weight:600}
+.rite .src{margin:0 0 10px;font-size:11.5px;line-height:1.9;color:var(--gold);letter-spacing:.3px}
+.rite .note{margin:0 0 12px;font-size:11.5px;line-height:1.9;color:#8b8171}
+.rite .note b{color:var(--ink-2)}
+.rite .verse{margin:0 0 12px;padding:10px 12px;border-left:2px solid var(--red);background:#fbf4e7;font-size:12.5px;line-height:1.9;color:var(--ink-2)}
+
+/* ---------- 铜盘与五钱 ---------- */
+header .sub p span.w,header p span.w{white-space:nowrap}
+header p span.sep{opacity:.45;margin:0 .5em}
+header p span.w{display:inline-block}
+@media (max-width:520px){header p span.sep{display:none}header p span.w{display:block}}
+.tray{
+  position:relative;margin:6px 0 0;padding:30px 12px 26px;border-radius:16px;
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(255,255,255,.35), rgba(255,255,255,0) 60%),
+    linear-gradient(180deg,#c9a06a,#a97f4b 55%,#8d6738);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35), inset 0 -10px 26px rgba(60,38,12,.3), 0 12px 26px rgba(80,55,20,.16);
+}
+.tray::after{
+  content:"";position:absolute;inset:9px;border-radius:11px;border:1px solid rgba(70,44,14,.35);
+  box-shadow:inset 0 0 22px rgba(70,44,14,.24);pointer-events:none;
+}
+.coins{display:flex;justify-content:center;gap:clamp(6px,2.4vw,14px);position:relative;z-index:1}
+.coin{width:clamp(50px,15.2vw,64px);aspect-ratio:1;perspective:640px;will-change:transform}
+.coin-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .62s cubic-bezier(.3,.8,.4,1)}
+.coin.flip .coin-inner{transform:rotateY(180deg)}
+.coin.spin .coin-inner{animation:spinY .38s linear infinite}
+@keyframes spinY{to{transform:rotateY(360deg)}}
+.coin.toss{animation:toss .96s cubic-bezier(.28,.62,.36,1) both}
+@keyframes toss{
+  0%{transform:translateY(0) rotate(0)}
+  22%{transform:translateY(-44px) rotate(-16deg)}
+  46%{transform:translateY(-54px) rotate(9deg)}
+  72%{transform:translateY(-6px) rotate(-4deg)}
+  88%{transform:translateY(3px) rotate(1.5deg)}
+  100%{transform:translateY(0) rotate(0)}
+}
+.face{
+  position:absolute;inset:0;border-radius:50%;backface-visibility:hidden;overflow:hidden;
+  background:transparent;
+}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;
+  filter:drop-shadow(0 4px 7px rgba(52,32,10,.34))}
+.face.back{transform:rotateY(180deg)}
+.slip{ /* 红纸签，写字 */
+  position:absolute;left:50%;top:50%;width:30%;height:30%;transform:translate(-50%,-50%);
+  background:linear-gradient(160deg,#c33a2c,#9c2b23);border-radius:2px;
+  display:grid;place-items:center;color:#fff6e8;font-size:clamp(10px,3.1vw,13.5px);
+  box-shadow:0 1px 3px rgba(60,20,10,.35), inset 0 0 0 1px rgba(255,235,210,.25);
+  z-index:2;
+}
+.slip span{transform:translateY(-1px)}
+
+.skins{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;margin:2px 0 14px}
+.skins .lab{font-size:11.5px;letter-spacing:2px;color:var(--gold);margin-right:2px}
+.skins button{
+  display:flex;align-items:center;gap:6px;padding:4px 10px 4px 5px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:rgba(255,255,255,.6);color:var(--ink-2);
+  font:inherit;font-size:12px;letter-spacing:1px;transition:.16s;
+}
+.skins button img{width:22px;height:22px;border-radius:50%;display:block}
+.skins button:hover{background:#fff;border-color:#c9b28c}
+.skins button[aria-pressed="true"]{border-color:var(--red);color:var(--red);background:#fff;box-shadow:0 2px 8px rgba(156,43,35,.12)}
+.coinname{margin:-2px 0 18px;text-align:center;font-size:11.5px;letter-spacing:1px;color:#948871}
+.coinname b{color:var(--ink-2);font-weight:600}
+.shaker{display:flex;align-items:center;justify-content:center;gap:12px;margin:20px 0 8px}
+.btn{
+  font:inherit;font-size:15px;letter-spacing:4px;padding:11px 30px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--red);background:var(--red);color:#fff6ec;
+  box-shadow:0 6px 16px rgba(156,43,35,.22);transition:.18s;
+}
+.btn:hover{background:var(--red-2);border-color:var(--red-2)}
+.btn:active{transform:translateY(1px)}
+.btn[disabled]{opacity:.55;cursor:default;box-shadow:none}
+.btn.ghost{background:transparent;color:var(--red);box-shadow:none}
+.hint{margin:10px 0 0;text-align:center;font-size:11.5px;color:var(--ink-2);letter-spacing:.4px;line-height:1.8}
+
+/* ---------- 结果 ---------- */
+.result{margin:22px 0 0}
+.result[hidden]{display:none}
+.slip-card{
+  position:relative;border:1px solid var(--line);border-radius:12px;background:
+    linear-gradient(180deg,#fffdf8,#fbf5e9);box-shadow:var(--shadow);padding:20px 18px 16px;
+  animation:rise .45s ease both;
+}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.slip-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.slip-no{font-size:12.5px;color:var(--gold);letter-spacing:2px}
+.grade{font-size:11.5px;letter-spacing:2px;padding:2px 8px;border-radius:4px;border:1px solid currentColor}
+.grade.g-ss{color:#9c2b23;background:#fdf1ec}
+.grade.g-zs{color:#8a6d3b;background:#fbf6e9}
+.grade.g-zp{color:#5f574c;background:#f4f0e6}
+.grade.g-xx{color:#3d3a35;background:#ece7db}
+.slip-name{margin:8px 0 0;font-size:26px;letter-spacing:4px;font-weight:600}
+.hexrow{display:flex;align-items:center;gap:7px;margin:12px 0 0;flex-wrap:wrap}
+.hexrow .mini{
+  width:20px;height:20px;border-radius:50%;position:relative;flex:0 0 auto;
+  background:radial-gradient(circle at 32% 28%,#e8cb99,#c49a58 60%,#9c7440);
+  box-shadow:inset 0 0 0 1px rgba(255,246,225,.5);
+  display:grid;place-items:center;font-size:9px;color:#5c3f18;
+}
+.hexrow .mini.mu{background:linear-gradient(180deg,#efe6d5,#e6dbc4);box-shadow:inset 0 0 0 1px rgba(120,96,60,.3);color:#8a7a5c}
+.hexrow code{font-family:inherit;font-size:13px;letter-spacing:3px;color:var(--ink-2)}
+.poem{display:flex;justify-content:center;gap:clamp(10px,3vw,18px);margin:18px 0 4px}
+.poem span{
+  writing-mode:vertical-rl;text-orientation:upright;
+  font-size:clamp(15px,4.2vw,18px);letter-spacing:3px;line-height:1.1;
+}
+.block-title{font-size:12px;letter-spacing:2px;color:var(--red);margin:20px 0 6px;display:flex;align-items:center;gap:8px}
+.block-title::before{content:"";width:14px;height:1px;background:var(--red);opacity:.6}
+.body-text{margin:0;font-size:14px;line-height:2;letter-spacing:.4px;color:var(--ink)}
+details.editorial{margin-top:16px;border-top:1px dashed var(--line);padding-top:10px}
+details.editorial summary{cursor:pointer;font-size:12px;color:var(--ink-2);letter-spacing:1px}
+details.editorial ul{margin:8px 0 0;padding-left:1.2em;font-size:12px;line-height:1.9;color:var(--ink-2)}
+.src{margin-top:12px;font-size:11px;color:#8a7a5c;line-height:1.8}
+.acts{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.acts button{font:inherit;font-size:12.5px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);cursor:pointer;letter-spacing:1px}
+.acts button:hover{border-color:var(--red);color:var(--red)}
+
+/* ---------- 一日一课 ---------- */
+.daily-note{font-size:12.5px;color:var(--ink-2);line-height:1.9;margin:0 0 4px}
+.date-tag{display:inline-block;font-size:11.5px;letter-spacing:1px;color:var(--gold);border:1px solid var(--line);
+  border-radius:4px;padding:2px 8px;margin-bottom:12px}
+
+/* ---------- 课谱 ---------- */
+.search input{width:100%;font:inherit;font-size:13px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;
+  background:rgba(255,255,255,.7);margin-bottom:12px;color:var(--ink)}
+.book{display:grid;gap:8px}
+.row{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:9px;
+  background:rgba(255,255,255,.6);cursor:pointer;transition:.16s}
+.row:hover{background:#fff;border-color:#c9b28c}
+.row .n{font-size:11.5px;color:var(--gold);letter-spacing:1px;flex:0 0 92px;white-space:nowrap}
+.row .nm{font-size:14.5px;letter-spacing:2px;white-space:nowrap}
+.row .hex{margin-left:auto;font-size:12px;letter-spacing:2px;color:var(--ink-2)}
+.row .g{font-size:11px;letter-spacing:1px;padding:1px 6px;border-radius:3px;border:1px solid currentColor}
+.empty{font-size:12.5px;color:var(--ink-2);padding:12px 0}
+
+footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:11px;color:#8a7a5c;line-height:1.9}
+footer a{color:var(--red);text-decoration:none;border-bottom:1px dotted var(--red)}
+@media (max-width:420px){
+  .titles h1{font-size:18px;letter-spacing:2px}
+  .toolbar{font-size:11px;gap:7px}
+  .slip-name{font-size:22px}
+  .poem{gap:8px}
+  .poem span{letter-spacing:1px}
+}
+@media (prefers-reduced-motion:reduce){
+  .coin.spin .coin-inner,.coin.toss{animation:none}
+  .slip-card{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="seal">靈課</div>
+    <div class="titles">
+      <h1>觀音靈課</h1>
+      <p><span class="w">五錢擲卦 · 三十二感應課</span><span class="sep">｜</span><span class="w">底本：靈巖山寺手錄本</span></p>
+    </div>
+    <div class="toolbar">
+      <label class="switch"><input type="checkbox" id="zhToggle"> 原文</label>
+      <span style="color:#a2988a;border-bottom:1px dotted #d7c6a3;cursor:default" title="离线版只用本页；签谱页请另行取用">签谱</span>
+    </div>
+  </header>
+
+  <details class="rite" id="rite">
+    <summary>占前仪轨 · 五钱为一课</summary>
+    <p class="src">底本《观世音菩萨感应灵课·占卜法须知》：欲叩，焚香祝祷，用净钱五文，于香烟上度过，手内擎摇。祷祝偈曰——</p>
+    <p class="verse">紫金化身千百億，白衣妙相三十二。稽首圓通自在尊，沙界咸稱大悲主。<br>南無大慈大悲靈感觀世音菩薩摩訶薩。</p>
+    <p class="src">志心念七遍，或三七遍，或一百八遍。叩而念，愿赐证明。今虔祈祷：弟子某某，所求某事，未决忧疑，即于三十二课内，欲占一课，勿顺人情，愿垂感应！</p>
+    <ol>
+      <li>净手。家有菩萨像则于像前<b>烧香三拜</b>；无像则即向课本烧香礼拜。</li>
+      <li>五钱各贴红纸、书上金木水火土，合于两掌，于<b>香烟上右绕三匝</b>，合掌当胸。</li>
+      <li>心中默祷所问之事，<b>称念「南无观世音菩萨」百八声</b>，心定再摇。</li>
+      <li>两手高举，连摇数摇，令其次序散乱，顺手掷于桌上，<b>自左至右</b>看五钱。</li>
+    </ol>
+    <p class="note">取序：遇钱重叠，<b>以下为左、上为右</b>；垂直并排而未看清落定先后，则<b>以上为左、下为右</b>。书出五行字者为<b>字</b>（正面，实圈），作「○」者为<b>幕</b>（背面，空圈）。</p>
+    <p class="note">钱制：古用铜钱五文，正面一字、背皆无字；今以硬币贴红纸代之，凡能辨正反者皆可。页内钱样列秦半两、汉五铢、开元通宝、宋元通宝、永乐通宝五式，只换钱貌，不移其位。偈颂依底本原文，不作简改。</p>
+  </details>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tabQian" aria-selected="true" data-view="qian">搖 課</button>
+    <button role="tab" id="tabDaily" role="tab" aria-selected="false" data-view="daily">一日一課</button>
+    <button role="tab" id="tabBook" aria-selected="false" data-view="book">課 譜</button>
+  </nav>
+
+  <!-- ===== 视图：摇课 ===== -->
+  <section class="view" id="view-qian">
+    <div class="skins" id="skins" role="group" aria-label="钱样"></div>
+    <div class="tray">
+      <div class="coins" id="coins"></div>
+    </div>
+    <div class="shaker">
+      <button class="btn" id="shakeBtn">搖 課</button>
+    </div>
+    <p class="hint">五钱各写金、木、水、火、土，自左至右成五位；<br>实圈为字（正面红签），空圈为幕（素背）。</p>
+    <p class="coinname" id="coinName"></p>
+    <div class="result" id="result" hidden></div>
+  </section>
+
+  <!-- ===== 视图：一日一课 ===== -->
+  <section class="view" id="view-daily" hidden>
+    <span class="date-tag" id="dateTag"></span>
+    <p class="daily-note">以当日干支为种，一日一课；同一天反复打开得同一课，次日自换。<br>课由数定，事在人为。</p>
+    <div class="result" id="dailyResult"></div>
+  </section>
+
+  <!-- ===== 视图：课谱 ===== -->
+  <section class="view" id="view-book" hidden>
+    <div class="search"><input id="bookSearch" type="search" placeholder="搜课次、卦名或卦象"></div>
+    <div class="book" id="bookList"></div>
+    <div class="empty" id="bookEmpty" hidden>没有匹配的课。</div>
+  </section>
+
+  <footer>
+    本页只做文献整理与民俗研究，不提供占卜服务，亦不代表任何宫观立场。<br>
+    卦辞、断曰据《观世音菩萨感应灵课》灵岩山寺藏 1946 年手录本（妙法电子书坊 2012 年排印）逐课照录；<br>
+    异文校记见每课「校记」；版本源流见《版本校勘》第七节，仓库 github.com/hhym/guanyinlingqian（离线版不设外跳）。
+  <span style="display:block;margin-top:8px;color:#a2988a">离线版 · 单文件自足，断网可摇；数据与校记全部内嵌，不读外部字体、图片与脚本。</span>
+  </footer>
+</div>
+
+<script src="guanyin.js"></script>
+</body>
+</html>
