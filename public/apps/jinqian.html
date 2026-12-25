@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="mojin">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#110f0e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>金钱卦 · 六十四卦金钱课</title>
+<style>
+/* ===== 主题配色（沿用 25 套实测值 + 护眼绿） ===== */
+:root{
+  --cw:88px;
+  --cw:clamp(64px,22vw,98px);
+  --bg:#110f0e;--bg2:#191614;--bg3:#211d1a;--line:#383029;
+  --line-rgb:56,48,41;
+  --text:#eae0ce;--text2:#bfb39c;--text3:#928676;
+  --text-rgb:234,224,206;
+  --accent:#cea460;--accent2:#e0ba80;--sel:rgba(206,164,96,.3);
+  --accent-rgb:206,164,96;
+  --ok:#609e70;--ok2:#86bc94;--warn:#c98a6a;--rela:#b28c52;--relb:#587eaa;
+  --danger:#be4838;--danger-rgb:190,72,56;
+  --paper:#35312f;--paper2:#45413f;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="mojin"]{
+  --bg:#110f0e;--bg2:#191614;--bg3:#211d1a;--line:#383029;
+  --line-rgb:56,48,41;
+  --text:#eae0ce;--text2:#bfb39c;--text3:#928676;
+  --text-rgb:234,224,206;
+  --accent:#cea460;--accent2:#e0ba80;--sel:rgba(206,164,96,.3);
+  --accent-rgb:206,164,96;
+  --ok:#609e70;--ok2:#86bc94;--warn:#c98a6a;--rela:#b28c52;--relb:#587eaa;
+  --danger:#be4838;--danger-rgb:190,72,56;
+  --paper:#35312f;--paper2:#45413f;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="ming"]{
+  --bg:#ffffff;--bg2:#f5f5f2;--bg3:#ecece8;--line:#d9d9d3;
+  --line-rgb:217,217,211;
+  --text:#1e2328;--text2:#5a626b;--text3:#8b939b;
+  --text-rgb:30,35,40;
+  --accent:#8a6a1e;--accent2:#a8842c;--sel:rgba(138,106,30,.22);
+  --accent-rgb:138,106,30;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#ffffff;--paper2:#fafaf8;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="yejian"]{
+  --bg:#000000;--bg2:#0c0c0c;--bg3:#171717;--line:#2b2b2b;
+  --line-rgb:43,43,43;
+  --text:#ece7db;--text2:#a8a294;--text3:#7b7468;
+  --text-rgb:236,231,219;
+  --accent:#d7b45c;--accent2:#efd394;--sel:rgba(215,180,92,.3);
+  --accent-rgb:215,180,92;
+  --ok:#8fae7e;--ok2:#b6d3a3;--warn:#c98a6a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#2c2c2c;--paper2:#3c3c3c;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="shenhui"]{
+  --bg:#3f4042;--bg2:#48484a;--bg3:#55565a;--line:#5f6064;
+  --line-rgb:95,96,100;
+  --text:#ededed;--text2:#c4c5c8;--text3:#9a9b9f;
+  --text-rgb:237,237,237;
+  --accent:#d8b76c;--accent2:#eed79f;--sel:rgba(216,183,108,.3);
+  --accent-rgb:216,183,108;
+  --ok:#8fae7e;--ok2:#b6d3a3;--warn:#c98a6a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#646569;--paper2:#707174;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="anzi"]{
+  --bg:#282a36;--bg2:#21222c;--bg3:#343746;--line:#3d4052;
+  --line-rgb:61,64,82;
+  --text:#e8e8f2;--text2:#b4b7cb;--text3:#8a8da3;
+  --text-rgb:232,232,242;
+  --accent:#bd93f9;--accent2:#d9c0ff;--sel:rgba(189,147,249,.3);
+  --accent-rgb:189,147,249;
+  --ok:#8fae7e;--ok2:#b6d3a3;--warn:#c98a6a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#464957;--paper2:#545764;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="qianlv"]{
+  --bg:#e0ead2;--bg2:#d0dcc3;--bg3:#c5d2b6;--line:#b2c1a3;
+  --line-rgb:178,193,163;
+  --text:#262f1e;--text2:#4b5940;--text3:#6c7962;
+  --text-rgb:38,47,30;
+  --accent:#4f7238;--accent2:#6b8f4d;--sel:rgba(79,114,56,.22);
+  --accent-rgb:79,114,56;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#f1f6eb;--paper2:#e5ecde;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="danlv"]{
+  --bg:#ffffff;--bg2:#e1f0e3;--bg3:#d4e8d7;--line:#c2dbc6;
+  --line-rgb:194,219,198;
+  --text:#1e2a21;--text2:#455548;--text3:#6c7c70;
+  --text-rgb:30,42,33;
+  --accent:#3f7a4c;--accent2:#5c9a68;--sel:rgba(63,122,76,.22);
+  --accent-rgb:63,122,76;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#ffffff;--paper2:#eef7f0;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="huyanlv"]{
+  --bg:#b6e0bd;--bg2:#bfe8c5;--bg3:#b6e0bd;--line:#a5c9ac;
+  --line-rgb:165,201,172;
+  --text:#1e2b22;--text2:#465a4c;--text3:#6a8072;
+  --text-rgb:30,43,34;
+  --accent:#8a6a1e;--accent2:#a8842c;--sel:rgba(138,106,30,.22);
+  --accent-rgb:138,106,30;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#c7edcc;--paper2:#bfe8c5;--shade-rgb:40,60,45;
+  --glow-a:.12;--glow-b:.10;
+  color-scheme:light;
+}
+html[data-theme="qinglan"]{
+  --bg:#eaf6fb;--bg2:#dbf1f9;--bg3:#cde9f3;--line:#b5d8e5;
+  --line-rgb:181,216,229;
+  --text:#15242c;--text2:#3e5360;--text3:#6a8290;
+  --text-rgb:21,36,44;
+  --accent:#2b6f8f;--accent2:#4588a7;--sel:rgba(43,111,143,.22);
+  --accent-rgb:43,111,143;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#f6fbfd;--paper2:#ebf7fc;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="qianhuang"]{
+  --bg:#fffbf0;--bg2:#fcf2da;--bg3:#f6e9c9;--line:#e7d6ad;
+  --line-rgb:231,214,173;
+  --text:#2b2314;--text2:#5b4f39;--text3:#84785e;
+  --text-rgb:43,35,20;
+  --accent:#8a6a12;--accent2:#a8892b;--sel:rgba(138,106,18,.22);
+  --accent-rgb:138,106,18;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#fffdf8;--paper2:#fdf8eb;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="taohong"]{
+  --bg:#fdf2f6;--bg2:#f9dfeb;--bg3:#f4d1e1;--line:#e8bbd1;
+  --line-rgb:232,187,209;
+  --text:#3a1f2b;--text2:#694454;--text3:#8e6c7b;
+  --text-rgb:58,31,43;
+  --accent:#b03a6e;--accent2:#c85786;--sel:rgba(176,58,110,.22);
+  --accent-rgb:176,58,110;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#fef9fb;--paper2:#fcedf4;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="rouhetao"]{
+  --bg:#fff8f5;--bg2:#f6ddcd;--bg3:#eecdb8;--line:#dfbca6;
+  --line-rgb:223,188,166;
+  --text:#39251c;--text2:#6a4b3d;--text3:#907366;
+  --text-rgb:57,37,28;
+  --accent:#b5622f;--accent2:#c87c4a;--sel:rgba(181,98,47,.22);
+  --accent-rgb:181,98,47;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#fffcfa;--paper2:#faece4;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="danhong"]{
+  --bg:#fffbfa;--bg2:#ffe6da;--bg3:#ffd8c8;--line:#efc2b0;
+  --line-rgb:239,194,176;
+  --text:#34201a;--text2:#67453b;--text3:#8e6b61;
+  --text-rgb:52,32,26;
+  --accent:#c0503f;--accent2:#d26f5e;--sel:rgba(192,80,63,.22);
+  --accent-rgb:192,80,63;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#fffdfd;--paper2:#fff1eb;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="yinhui"]{
+  --bg:#fbfbfc;--bg2:#e6e7e9;--bg3:#dbdcdf;--line:#cacdd1;
+  --line-rgb:202,205,209;
+  --text:#22252a;--text2:#555b62;--text3:#81888f;
+  --text-rgb:34,37,42;
+  --accent:#5c6670;--accent2:#76818c;--sel:rgba(92,102,112,.22);
+  --accent-rgb:92,102,112;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#fdfdfe;--paper2:#f1f2f3;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="moka"]{
+  --bg:#5e4031;--bg2:#4d3427;--bg3:#6b4b3a;--line:#7a5949;
+  --line-rgb:122,89,73;
+  --text:#f7ede4;--text2:#d6c0af;--text3:#ab917e;
+  --text-rgb:247,237,228;
+  --accent:#d9a96a;--accent2:#ecc78f;--sel:rgba(217,169,106,.3);
+  --accent-rgb:217,169,106;
+  --ok:#8fae7e;--ok2:#b6d3a3;--warn:#c98a6a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#785b4c;--paper2:#83685a;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="mokaqian"]{
+  --bg:#f6efe8;--bg2:#e8dbcf;--bg3:#ddcbbd;--line:#ccb7a7;
+  --line-rgb:204,183,167;
+  --text:#33251c;--text2:#64503f;--text3:#8c7562;
+  --text-rgb:51,37,28;
+  --accent:#8a5a35;--accent2:#a97348;--sel:rgba(138,90,53,.22);
+  --accent-rgb:138,90,53;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#fbf8f5;--paper2:#f2ebe5;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="liangse"]{
+  --bg:#ffffff;--bg2:#ffffff;--bg3:#f2f2f2;--line:#000000;
+  --line-rgb:0,0,0;
+  --text:#000000;--text2:#1c1c1c;--text3:#4d4d4d;
+  --text-rgb:0,0,0;
+  --accent:#1a1a1a;--accent2:#000000;--sel:rgba(26,26,26,.22);
+  --accent-rgb:26,26,26;
+  --ok:#4f7a3f;--ok2:#6d9a58;--warn:#a4612f;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#ffffff;--paper2:#ffffff;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="anse"]{
+  --bg:#000000;--bg2:#000000;--bg3:#141414;--line:#5a5a5a;
+  --line-rgb:90,90,90;
+  --text:#ffffff;--text2:#e6e6e6;--text3:#b3b3b3;
+  --text-rgb:255,255,255;
+  --accent:#ffffff;--accent2:#ffffff;--sel:rgba(255,255,255,.3);
+  --accent-rgb:255,255,255;
+  --ok:#8fae7e;--ok2:#b6d3a3;--warn:#c98a6a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#292929;--paper2:#3a3a3a;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="anlv"]{
+  --bg:#000000;--bg2:#04140a;--bg3:#0a2210;--line:#1f5c2c;
+  --line-rgb:31,92,44;
+  --text:#d9ffd9;--text2:#6fe06f;--text3:#3fa03f;
+  --text-rgb:217,255,217;
+  --accent:#00e000;--accent2:#66ff66;--sel:rgba(0,224,0,.3);
+  --accent-rgb:0,224,0;
+  --ok:#8fae7e;--ok2:#b6d3a3;--warn:#c98a6a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#203626;--paper2:#314536;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="anhuang"]{
+  --bg:#050600;--bg2:#0c0e00;--bg3:#141700;--line:#4d4a00;
+  --line-rgb:77,74,0;
+  --text:#f7f2b4;--text2:#cdc65a;--text3:#8f8a3a;
+  --text-rgb:247,242,180;
+  --accent:#e8d800;--accent2:#fff45c;--sel:rgba(232,216,0,.3);
+  --accent-rgb:232,216,0;
+  --ok:#8fae7e;--ok2:#b6d3a3;--warn:#c98a6a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#292c17;--paper2:#3a3c29;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="yunbailan"]{
+  --bg:#f7f9fc;--bg2:#eef2f8;--bg3:#e3e9f2;--line:#d5dce6;
+  --line-rgb:213,220,230;
+  --text:#1f2a37;--text2:#55606e;--text3:#7b8593;
+  --text-rgb:31,42,55;
+  --accent:#3a66d8;--accent2:#a9c2fa;--sel:rgba(58,102,216,.22);
+  --accent-rgb:58,102,216;
+  --ok:#3f7a4f;--ok2:#6fa57c;--warn:#8a6010;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b84a43;--danger-rgb:184,74,67;
+  --paper:#fbfcfe;--paper2:#f6f8fb;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="nuanshazong"]{
+  --bg:#faf6f1;--bg2:#f2eae0;--bg3:#e9ded0;--line:#dccdbb;
+  --line-rgb:220,205,187;
+  --text:#33261c;--text2:#64513f;--text3:#8c7963;
+  --text-rgb:51,38,28;
+  --accent:#8f5a2e;--accent2:#c9a67c;--sel:rgba(143,90,46,.22);
+  --accent-rgb:143,90,46;
+  --ok:#4f7a3f;--ok2:#7aa269;--warn:#8a6010;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3403a;--danger-rgb:179,64,58;
+  --paper:#fdfbf9;--paper2:#f8f3ee;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="songmolv"]{
+  --bg:#f4f8f2;--bg2:#e8f0e4;--bg3:#dae7d5;--line:#c6d6c0;
+  --line-rgb:198,214,192;
+  --text:#1f2b22;--text2:#4e5c50;--text3:#74836f;
+  --text-rgb:31,43,34;
+  --accent:#37704a;--accent2:#86b792;--sel:rgba(55,112,74,.22);
+  --accent-rgb:55,112,74;
+  --ok:#3f7a4f;--ok2:#6fa57c;--warn:#8a6010;--rela:#8a6a2a;--relb:#3f6f9a;
+  --danger:#b3483f;--danger-rgb:179,72,63;
+  --paper:#fafcf9;--paper2:#f2f7f0;--shade-rgb:70,60,48;
+  --glow-a:.14;--glow-b:.12;
+  color-scheme:light;
+}
+html[data-theme="yehangmolan"]{
+  --bg:#0e1420;--bg2:#16202e;--bg3:#1e2a3a;--line:#2c3a4e;
+  --line-rgb:44,58,78;
+  --text:#e6edf5;--text2:#a8b6c7;--text3:#718090;
+  --text-rgb:230,237,245;
+  --accent:#4c9aff;--accent2:#8fbeff;--sel:rgba(76,154,255,.3);
+  --accent-rgb:76,154,255;
+  --ok:#5fb477;--ok2:#8acb9c;--warn:#e0a94a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#323d4c;--paper2:#424c5a;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="shimocheng"]{
+  --bg:#141414;--bg2:#1c1c1e;--bg3:#262628;--line:#343438;
+  --line-rgb:52,52,56;
+  --text:#ededed;--text2:#b4b4b8;--text3:#7e7e84;
+  --text-rgb:237,237,237;
+  --accent:#e08a3c;--accent2:#ffb870;--sel:rgba(224,138,60,.3);
+  --accent-rgb:224,138,60;
+  --ok:#6fbf73;--ok2:#97d49a;--warn:#e0a94a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#3a3a3b;--paper2:#49494a;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+html[data-theme="wuyezi"]{
+  --bg:#161320;--bg2:#1e1a2b;--bg3:#282338;--line:#38314c;
+  --line-rgb:56,49,76;
+  --text:#e8e6f0;--text2:#b0aac6;--text3:#827c96;
+  --text-rgb:232,230,240;
+  --accent:#a78bfa;--accent2:#c7b4ff;--sel:rgba(167,139,250,.3);
+  --accent-rgb:167,139,250;
+  --ok:#5fb477;--ok2:#8acb9c;--warn:#e0a94a;--rela:#c6a35a;--relb:#7fa3c4;
+  --danger:#e06c75;--danger-rgb:224,108,117;
+  --paper:#3b374a;--paper2:#4a4658;--shade-rgb:0,0,0;
+  --glow-a:.18;--glow-b:.16;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior:none}
+body{
+  background:
+    radial-gradient(120vmin 70vmin at 50% -8%, rgba(var(--accent-rgb),var(--glow-a)), transparent 62%),
+    radial-gradient(90vmin 60vmin at 85% 108%, rgba(var(--danger-rgb),var(--glow-b)), transparent 62%),
+    var(--bg);
+  color:var(--text);
+  font-family:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC",serif;
+  overflow:hidden;
+}
+.app{height:100%;display:flex;flex-direction:column;
+  padding-top:env(safe-area-inset-top)}
+
+/* 顶栏 */
+.hdr{display:flex;align-items:center;padding:12px 16px 4px}
+.hdr .iconbtn{margin-left:12px}
+.hdr .t{flex:1;min-width:0}
+.hdr h1{margin:0;font-size:19px;letter-spacing:.3em;text-indent:.3em;color:var(--accent2);font-weight:600}
+.hdr p{margin:4px 0 0;font-size:11px;letter-spacing:.1em;color:var(--text3)}
+.iconbtn{flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:1px solid rgba(var(--accent-rgb),.35);
+  background:rgba(var(--accent-rgb),.06);display:flex;align-items:center;justify-content:center;
+  cursor:pointer;padding:0}
+.iconbtn .sw{width:16px;height:16px;border-radius:50%;border:1px solid rgba(var(--text-rgb),.4);
+  background:linear-gradient(135deg,var(--accent) 0 50%,var(--danger) 50% 100%)}
+.iconbtn:active{transform:scale(.94)}
+
+/* 摇卦主舞台 */
+.stage{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;
+  padding:4px 14px 0}
+.ask{margin:0;font-size:12.5px;line-height:1.9;letter-spacing:.08em;color:var(--text3);text-align:center}
+.ask b{color:var(--accent2);font-weight:400}
+.field{position:relative;display:flex;justify-content:center;padding:4px 0 2px}
+.field::before{content:"";position:absolute;left:50%;top:50%;width:86%;height:calc(var(--cw)*0.24);
+  transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(var(--accent-rgb),.16),transparent 78%);
+  filter:blur(2px)}
+.coins{display:flex;flex-direction:column;align-items:center}
+/* 两排：上排 四/五/上，下排 初/二/三（初爻在下，与卦画同向） */
+.row{display:flex;justify-content:center;align-items:flex-start}
+.cw{display:flex;flex-direction:column;align-items:center;width:var(--cw);margin:6px 7px 0}
+.cw em{margin-top:4px}
+.cw em{font-style:normal;font-size:10px;letter-spacing:.14em;color:var(--text3);opacity:.85}
+.cw em.yang{color:var(--accent2);opacity:1}
+.cw em.yin{color:var(--relb);opacity:1}
+.coin{width:var(--cw);height:var(--cw);perspective:620px}
+.inner{position:relative;width:100%;height:100%;-webkit-transform-style:preserve-3d;transform-style:preserve-3d;
+  transition:transform .78s cubic-bezier(.32,.06,.24,1)}
+.face{position:absolute;top:0;right:0;bottom:0;left:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:50%}
+.face img{width:100%;height:100%;display:block;border-radius:50%;
+  filter:drop-shadow(0 5px 9px rgba(var(--shade-rgb),.55))}
+.face.back{-webkit-transform:rotateY(180deg);transform:rotateY(180deg)}
+.coin.idle .face img{opacity:.88;filter:drop-shadow(0 4px 7px rgba(var(--shade-rgb),.45)) grayscale(.12)}
+.out{display:none;flex-direction:column;align-items:center;text-align:center}
+.out>*{margin-top:7px}
+.out>*:first-child{margin-top:0}
+.out.on{display:flex}
+.out .gno2{font-size:11px;letter-spacing:.3em;color:var(--danger)}
+.out .gname2{font-size:23px;letter-spacing:.16em;color:var(--text)}
+.out .chips2{display:flex;justify-content:center;flex-wrap:wrap}
+.out .chips2 .chip{margin:0 3px}
+.out .obtn{margin-top:2px;font-family:inherit;cursor:pointer;font-size:12.5px;letter-spacing:.2em;
+  color:var(--accent2);background:none;border:1px solid rgba(var(--accent-rgb),.45);
+  border-radius:999px;padding:6px 18px}
+.out .berr{font-size:11px;color:var(--danger);max-width:88vw;line-height:1.5;word-break:break-all}
+.legend{font-size:11px;letter-spacing:.06em;color:var(--text3);text-align:center;line-height:1.85}
+.legend i{font-style:normal;color:var(--accent2)}
+.legend span{color:var(--relb)}
+
+/* 底部操作条 */
+.bar{flex:0 0 auto;display:flex;align-items:center;
+  padding:10px 14px calc(12px + env(safe-area-inset-bottom))}
+.btn{border:1px solid rgba(var(--accent-rgb),.55);font-family:inherit;cursor:pointer;
+  color:var(--accent2);transition:transform .12s,background .18s;
+  background:linear-gradient(180deg,rgba(var(--accent-rgb),.18),rgba(var(--accent-rgb),.07))}
+.btn.primary{flex:1;height:50px;border-radius:14px;font-size:17px;letter-spacing:.34em;text-indent:.34em;
+  box-shadow:0 8px 20px rgba(var(--shade-rgb),.35), inset 0 1px 0 rgba(255,255,255,.06)}
+.btn.ghost{height:50px;padding:0 16px;border-radius:14px;font-size:13.5px;letter-spacing:.1em;
+  border-color:rgba(var(--text-rgb),.16);color:var(--text2);background:rgba(var(--text-rgb),.04)}
+.bar .btn+.btn{margin-left:10px}
+.btn:active{transform:scale(.97)}
+.btn[disabled]{opacity:.55;pointer-events:none}
+
+/* 弹层 */
+.sheet{position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;z-index:40;background:var(--bg);display:flex;flex-direction:column;
+  -webkit-transform:translateY(101%);transform:translateY(101%);
+  -webkit-transition:-webkit-transform .34s cubic-bezier(.3,.72,.2,1);transition:transform .34s cubic-bezier(.3,.72,.2,1);
+  padding-top:env(safe-area-inset-top);will-change:transform}
+.sheet.open{-webkit-transform:none;transform:none}
+#sheetCard{z-index:60}
+.sheet-top{flex:0 0 auto;display:flex;align-items:center;padding:12px 14px;
+  border-bottom:1px solid rgba(var(--text-rgb),.08)}
+.sheet-top .st{flex:1;font-size:13px;letter-spacing:.2em;color:var(--text2)}
+.sheet-top .x{margin-left:10px}
+.x{width:34px;height:34px;border-radius:50%;border:1px solid rgba(var(--text-rgb),.14);background:none;
+  color:var(--text2);font-size:17px;line-height:1;display:flex;align-items:center;justify-content:center;
+  font-family:inherit;cursor:pointer}
+.scroll{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+
+/* 卦象详情 */
+.doc{padding:18px 18px 26px;max-width:720px;margin:0 auto;width:100%}
+.gno{font-size:12px;letter-spacing:.3em;color:var(--danger);text-align:center}
+.gname{font-size:27px;letter-spacing:.14em;text-align:center;margin:6px 0 8px;color:var(--text)}
+.chips{display:flex;justify-content:center;flex-wrap:wrap}
+.chips .chip{margin:4px}
+.chip{font-size:11.5px;letter-spacing:.08em;color:var(--text3);border:1px solid rgba(var(--line-rgb),.9);
+  border-radius:999px;padding:3px 10px}
+.chip.hot{color:var(--danger);border-color:rgba(var(--danger-rgb),.4);background:rgba(var(--danger-rgb),.06)}
+.guabox{display:flex;justify-content:center;margin:16px 0 4px}
+.gua{display:flex;flex-direction:column-reverse;align-items:center}
+.gua i{margin:3.5px 0}
+.gua i{display:block;height:9px;width:104px;border-radius:2px;
+  background:linear-gradient(180deg,var(--accent2),var(--accent))}
+.gua i.yin{background:none;display:flex;height:9px}
+.gua i.yin::before{margin-right:11px}
+.gua i.yin::before,.gua i.yin::after{content:"";flex:1;border-radius:2px;
+  background:linear-gradient(180deg,var(--accent2),var(--accent))}
+.poem{margin:16px 0 0;text-align:center;font-size:18px;line-height:2.2;letter-spacing:.05em}
+.poem div{white-space:nowrap}
+.sec{margin-top:22px}
+.sec h3{margin:0 0 8px;font-size:12px;letter-spacing:.3em;color:var(--danger);font-weight:600;
+  display:flex;align-items:center}
+.sec h3::after{content:"";flex:1;margin-left:10px;height:1px;background:linear-gradient(90deg,rgba(var(--danger-rgb),.35),transparent)}
+.sec p{margin:0;font-size:15px;line-height:1.95;text-align:justify;color:var(--text2)}
+.items{margin-top:2px}
+.items div{font-size:14.5px;line-height:1.85;padding:9px 0;border-bottom:1px dashed rgba(var(--line-rgb),.5);
+  display:flex}
+.items div b{margin-right:10px}
+.items b{flex:0 0 4.4em;color:var(--danger);font-weight:600}
+.items span{flex:1;color:var(--text)}
+details.orig{margin-top:20px;border-top:1px solid rgba(var(--line-rgb),.4);padding-top:12px}
+details.orig summary{font-size:12px;letter-spacing:.26em;color:var(--text3);cursor:pointer;list-style:none}
+details.orig summary::-webkit-details-marker{display:none}
+details.orig summary::before{content:"▸ ";color:var(--accent)}
+details.orig[open] summary::before{content:"▾ "}
+details.orig p{font-size:14px;line-height:1.9;color:var(--text2);margin:10px 0 0}
+.note{margin-top:18px;font-size:11.5px;line-height:1.8;color:var(--text3)}
+.note i{font-style:normal;color:var(--danger)}
+
+/* 卦象大全 */
+.wall{padding:12px 10px 30px;display:flex;flex-wrap:wrap;justify-content:space-between}
+.gcard{background:var(--paper);border:1px solid rgba(var(--line-rgb),.8);border-radius:10px;
+  padding:10px 6px;text-align:center;color:var(--text);font-family:inherit;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;
+  width:calc(33.333% - 7px);margin-bottom:9px}
+.gcard:active{transform:scale(.97)}
+.gcard em{font-style:normal;font-size:10.5px;color:var(--text3);letter-spacing:.06em}
+.gcard b{font-size:13.5px;font-weight:500;letter-spacing:.06em}
+.gcard .gua i{margin:1.5px 0}
+.gcard .gua i{height:4px;width:42px}
+.gcard .gua i.yin{height:4px}
+.gcard .gua i.yin::before{margin-right:5px}
+.gcard .mk{font-size:9.5px;color:var(--accent);border:1px solid rgba(var(--accent-rgb),.45);
+  border-radius:3px;padding:0 3px}
+
+/* 配色面板 */
+.tgrid{display:flex;flex-wrap:wrap;justify-content:space-between;padding:10px 12px 28px}
+.tchip{display:flex;align-items:center;width:calc(50% - 3px);margin-bottom:6px;background:none;border:1px solid transparent;border-radius:8px;
+  padding:5px 6px;font-family:inherit;font-size:12.5px;color:var(--text2);text-align:left;cursor:pointer}
+.tchip.on{border-color:var(--accent);color:var(--accent2);background:var(--sel)}
+.tchip i{flex:0 0 auto;width:22px;height:22px;border-radius:7px;display:flex;align-items:flex-end;
+  justify-content:flex-end;padding:3px;border:1px solid rgba(var(--text-rgb),.25)}
+.tchip i b{width:9px;height:9px;border-radius:50%;display:block}
+.tchip span em{font-style:normal;display:block;font-size:10px;color:var(--text3);letter-spacing:.05em}
+
+/* 宽屏：六枚一排，尺寸收敛 */
+@media (min-width:620px){
+  :root{--cw:88px}
+  .cw{margin:8px 10px 0}
+  .app{max-width:860px;margin:0 auto}
+
+  .gcard{width:calc(25% - 8px)}
+}
+@media (max-height:520px) and (orientation:landscape){
+  :root{--cw:56px;--cw:clamp(42px,12vh,60px)}
+  .cw{margin:4px 5px 0}
+
+  .hdr{padding:8px 14px 2px}
+  .hdr h1{font-size:16px}
+  .bar{padding:8px 14px calc(8px + env(safe-area-inset-bottom))}
+  .btn.primary,.btn.ghost{height:44px}
+}
+@media (max-height:640px){
+  :root{--cw:70px;--cw:clamp(52px,18vw,76px)}
+  .ask{font-size:11.5px;line-height:1.7}
+  .legend{font-size:10.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  .inner{transition-duration:.01s}
+  .sheet{transition-duration:.01s}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="hdr">
+    <div class="t">
+      <h1>金 钱 卦</h1>
+      <p>六十四卦金钱课 · 太平天国背圣宝</p>
+    </div>
+    <button class="iconbtn" id="btnTheme" aria-label="切换配色"><i class="sw"></i></button>
+  </div>
+
+  <div class="stage">
+    <p class="ask" id="ask">静心默念所问之事（婚姻、事业、财运、学业……）<br>然后点下方 <b>摇 卦</b>，掷六枚铜钱</p>
+
+    <div class="field">
+      <div class="coins" id="coins"></div>
+    </div>
+
+    <div class="out" id="out">
+      <div class="gno2" id="onum"></div>
+      <div class="gname2" id="oname"></div>
+      <div class="chips2" id="ochip"></div>
+      <button class="obtn" id="obtn">查看详解</button>
+      <div class="berr" id="berr"></div>
+    </div>
+
+    <p class="legend" id="legend">
+      字面「太平天国」为阳 <i>——</i>　背面「圣宝」为阴 <span>- -</span><br>
+      六枚自左向右、自下而上，依次为初爻至上爻
+    </p>
+  </div>
+
+  <div class="bar">
+    <button class="btn ghost" id="btnWall">卦象大全</button>
+    <button class="btn primary" id="btnToss">摇 卦</button>
+  </div>
+</div>
+
+<!-- 卦象详情 -->
+<div class="sheet" id="sheetCard">
+  <div class="sheet-top">
+    <div class="st">卦 象</div>
+    <button class="x" data-close="sheetCard" aria-label="关闭">✕</button>
+  </div>
+  <div class="scroll">
+    <div class="doc">
+      <div class="gno" id="cno">第 1 卦</div>
+      <div class="gname" id="cname">乾为天</div>
+      <div class="chips" id="cchips"></div>
+      <div class="guabox"><div class="gua" id="cgua"></div></div>
+      <div class="poem" id="cpoem"></div>
+      <div class="sec"><h3>象 曰</h3><p id="cgloss"></p></div>
+      <div class="sec"><h3>分 项</h3><div class="items" id="citems"></div></div>
+      <div class="sec" id="corig" style="display:none">
+        <details class="orig" open><summary>原 书</summary>
+          <p id="cyuci"></p><p id="cdianyu"></p><p id="cduan"></p>
+        </details>
+      </div>
+      <div class="note" id="cnote"></div>
+      <div class="note">课诗属民间流传文本，分项吉凶为原站整理，仅供个人研究参考。</div>
+    </div>
+  </div>
+  <div class="bar">
+    <button class="btn ghost" id="btnBack">返 回</button>
+    <button class="btn primary" id="btnAgain">再摇一卦</button>
+  </div>
+</div>
+
+<!-- 卦象大全 -->
+<div class="sheet" id="sheetWall">
+  <div class="sheet-top">
+    <div class="st">卦 象 大 全 · <span id="wnum">64</span></div>
+    <button class="x" data-close="sheetWall" aria-label="关闭">✕</button>
+  </div>
+  <div class="scroll"><div class="wall" id="wall"></div></div>
+</div>
+
+<!-- 配色 -->
+<div class="sheet" id="sheetTheme">
+  <div class="sheet-top">
+    <div class="st">主 题 配 色 · <span id="tnum"></span> 套</div>
+    <button class="x" data-close="sheetTheme" aria-label="关闭">✕</button>
+  </div>
+  <div class="scroll"><div class="tgrid" id="tgrid"></div></div>
+</div>
+
+<script src="jinqian.js"></script>
+</body>
+</html>

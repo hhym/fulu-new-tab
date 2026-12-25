@@ -4,6 +4,7 @@ import noteIconUrl from '@newtab/assets/note.svg?url&no-inline'
 import recorderIconUrl from '@newtab/assets/recorder.svg?url&no-inline'
 import lingqianIconUrl from '@newtab/assets/lingqian.svg?url&no-inline'
 import guanyinIconUrl from '@newtab/assets/guanyin.svg?url&no-inline'
+import jinqianIconUrl from '@newtab/assets/jinqian.svg?url&no-inline'
 
 export const BUILT_IN_APP_URL_PREFIX = 'lemon-new-tab://app/'
 
@@ -33,6 +34,13 @@ export const builtInApps = {
     iconUrl: guanyinIconUrl,
     /** 页面型应用：观音灵课 · 五钱掷卦 */
     page: '/apps/guanyin.html' as PublicPath,
+  },
+  jinqian: {
+    id: 'jinqian',
+    titleKey: 'builtinApps.jinqian',
+    iconUrl: jinqianIconUrl,
+    /** 页面型应用：金钱卦 · 六十四卦金钱课 */
+    page: '/apps/jinqian.html' as PublicPath,
   },
 } as const
 

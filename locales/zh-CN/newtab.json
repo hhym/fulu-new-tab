@@ -62,7 +62,8 @@
     "title": "内置应用管理",
     "recorder": "复古开盘录音机",
     "lingqian": "灵签 · 卡片抽签",
-    "guanyin": "观音灵课 · 五钱掷卦"
+    "guanyin": "观音灵课 · 五钱掷卦",
+    "jinqian": "金钱卦 · 六十四卦金钱课"
   },
   "changelog": {
     "hideMajor": "版本升级时不弹出",

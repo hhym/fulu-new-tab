@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.8 (2026-12-25) Fulu New Tab
+
+### Features ✨
+
+- New built-in app "Coin Oracle · 64 Hexagrams": toss six coins to cast one of the 64 hexagrams, with hexagram name, virtue, verse, plain-language reading and per-topic guidance (career, wealth, marriage and more); includes a hexagram index sheet and several colour themes, fully offline (Taiping Heavenly Kingdom reverse coin design)
+
 ## 4.3.7 (2026-12-24) Fulu New Tab
 
 ### Features ✨
