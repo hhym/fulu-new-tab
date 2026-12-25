@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.10 (2026-12-25) Fulu New Tab
+
+### Features ✨
+
+- In-app logo refreshed to match: `assets/icon.svg` now carries the gold badge instead of the vector gourd, so the settings sidebar header and the About page show the same mark as the extension icon
+
 ## 4.3.9 (2026-12-25) Fulu New Tab
 
 ### Features ✨

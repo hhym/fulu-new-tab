@@ -3,7 +3,7 @@ import type { ScrollbarInstance } from 'element-plus'
 import { useTranslation } from 'i18next-vue'
 import ChevronRightRound from '~icons/ic/round-chevron-right'
 
-import Icon from '@/assets/icon.svg?component'
+import Icon from '@/assets/icon.svg?url'
 
 import { SETTINGS_PAGES } from '../composables/SettingsAsyncViews'
 
@@ -39,7 +39,7 @@ const emit = defineEmits<{
     >
       <div class="settings-menu__icon">
         <el-icon v-if="!isMobile">
-          <Icon />
+          <img :src="Icon" class="settings-menu__logo" alt="" />
         </el-icon>
         <span v-else>{{ t('title') }}</span>
       </div>

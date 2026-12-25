@@ -603,6 +603,14 @@ html.colorful.dialog-transparent .settings__dialog {
       font-size: 34px;
     }
 
+    .settings-menu__logo {
+      width: 1em;
+      height: 1em;
+      display: block;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
     .is-mobile & {
       padding: 31px 30px 10px;
       font-size: 25px;
