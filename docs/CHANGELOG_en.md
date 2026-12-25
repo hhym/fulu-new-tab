@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.3.9 (2026-12-25) Fulu New Tab
+
+### Features ✨
+
+- New extension icon: the gold badge (headset + globe) is now the product logo, exported at 16/24/32/48/64/96/128/256/512 with a transparent circular edge, applied to the toolbar, extensions page, popup and shortcut icons
+
 ## 4.3.8 (2026-12-25) Fulu New Tab
 
 ### Features ✨
