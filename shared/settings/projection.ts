@@ -1,4 +1,4 @@
-import { BgType, ClockWeight, DrawerDirection, SortMode } from '../enums.ts'
+import { BgType, ClockSkin, ClockWeight, DrawerDirection, SortMode } from '../enums.ts'
 import { BUILT_IN_SEARCH_ENGINE_KEYS, normalizeBuiltInSearchEngineOrder } from '../searchEngines.ts'
 import { normalizeSuggestionProviders } from '../searchSuggestionProviders.ts'
 
@@ -49,6 +49,7 @@ const ENUMS: Record<string, readonly unknown[]> = {
   'background.bing.cachedResolution': [null, '1080p', 'uhd'],
   'background.rotation.order': ['random', 'ordered'],
   'background.dynamic.fps': [25, 30, 45, 60, 120],
+  'clock.skin': Object.values(ClockSkin),
   'clock.weight.time': Object.values(ClockWeight),
   'clock.weight.date': Object.values(ClockWeight),
   'bookmark.direction': Object.values(DrawerDirection),

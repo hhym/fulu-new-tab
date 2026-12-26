@@ -9,14 +9,21 @@ import { ClockWeight } from '@/shared/enums'
 import { isChinese } from '@/shared/i18n'
 import { useSettingsStore } from '@/shared/settings'
 
+import ClockAlmanac from './ClockAlmanac.vue'
+
 import { dayjsLanguage, ensureLunarPlugin } from '@newtab/shared/dayjs'
 import { getTimePeriod } from '@newtab/shared/timePeriod'
 
 const { t } = useTranslation('newtab')
 const settings = useSettingsStore()
+
+/** 老黄历钟面皮肤：纸面卡片 + 农历宜忌，字号按设置走但要给卡片留位置 */
+const isAlmanac = computed(() => settings.clock.skin === 'almanac')
+const almanacTimeSize = computed(() => Math.min(Math.max(settings.clock.size, 30), 96))
+
 const lunarReady = ref(false)
 const showLunar = computed(
-  () => settings.clock.showDate && settings.clock.showLunar && isChinese.value,
+  () => !isAlmanac.value && settings.clock.showDate && settings.clock.showLunar && isChinese.value,
 )
 
 watch(
@@ -121,7 +128,22 @@ const dateStyle = computed(() => {
 </script>
 
 <template>
+  <ClockAlmanac
+    v-if="isAlmanac"
+    :now="timeNow"
+    :hour="formattedTime.hour"
+    :minute="formattedTime.minute"
+    :second="formattedSecond"
+    :meridiem="isChinese ? meridiemZH : meridiem"
+    :weekday="formattedDate.weekday"
+    :size="almanacTimeSize"
+    :date-size="settings.clock.dateSize"
+    :show-seconds="settings.clock.showSeconds"
+    :show-meridiem="settings.clock.meridiem.show"
+    :style="clockRootStyle"
+  />
   <div
+    v-else
     class="clock noselect"
     :class="[
       settings.clock.style.shadow ? 'clock--shadow' : undefined,

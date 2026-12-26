@@ -202,6 +202,11 @@
     },
     "newStyle": "新風格",
     "newStyleDesc": "若開啟將同時開啟「顯示「上午／下午」”以及「顯示秒數」且不可關閉",
+    "skin": {
+      "title": "鐘面皮膚",
+      "plain": "素面",
+      "almanac": "老黃曆"
+    },
     "secondsTip": "開啟會增加性能消耗",
     "shadow": "顯示陰影",
     "showDate": "顯示日期",

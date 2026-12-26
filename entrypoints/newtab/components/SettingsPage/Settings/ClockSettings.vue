@@ -68,6 +68,18 @@ function formatTransparency(value: number) {
         :label="t('newtab:common.enable')"
       />
       <template v-if="settings.clock.enabled">
+        <div class="settings__item settings__item--horizontal">
+          <div class="settings__label">{{ t('clock.skin.title') }}</div>
+          <el-select
+            v-model="settings.clock.skin"
+            style="width: 120px"
+            popper-class="settings-item-popper"
+            :show-arrow="false"
+          >
+            <el-option :label="t('clock.skin.plain')" value="plain" />
+            <el-option :label="t('clock.skin.almanac')" value="almanac" />
+          </el-select>
+        </div>
         <SettingsSwitch
           class="settings__item--with-note settings-control-wide"
           v-model="settings.clock.newStyle"

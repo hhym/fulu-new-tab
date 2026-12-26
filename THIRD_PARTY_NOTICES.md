@@ -38,3 +38,18 @@ Listing them does not grant trademark rights or determine the copyright license 
 - `duckduckgo.svg`
 - `google.svg`
 - `yandex.svg`
+
+## 历法库 / Calendar library
+
+老黄历钟面用到农历、干支、宜忌、彭祖百忌等历法换算，使用与「福禄老黄历」桌面版同一套算法的
+[lunar-javascript](https://github.com/6tail/lunar-javascript)（v1.7.9），原样收录在
+`entrypoints/newtab/vendor/lunar-javascript.js`，未修改算法，只加了一层 ESM 包装。
+
+The almanac clock skin needs lunar/sexagenary/yi-ji calculations and uses
+[lunar-javascript](https://github.com/6tail/lunar-javascript) (v1.7.9), the JavaScript port of the
+same algorithm as the Fulu Almanac desktop app. It is vendored unmodified at
+`entrypoints/newtab/vendor/lunar-javascript.js` with a thin ESM wrapper.
+
+- 许可证 / License: MIT
+- 版权 / Copyright: (c) 2018 6tail
+- 许可证全文见 / Full text: `entrypoints/newtab/vendor/lunar-javascript.LICENSE`

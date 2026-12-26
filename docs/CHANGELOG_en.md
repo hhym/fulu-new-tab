@@ -1,5 +1,17 @@
 # Changelog
 
+## 4.3.11 (2026-12-26) Fulu New Tab
+
+### Features ✨
+
+- New "Almanac" clock skin (Settings → Clock → Clock skin): a rice-paper card that shows a large HH:MM clock, the lunar date with Chinese weekday, the year/month/day sexagenary pillars plus nayin, a big vermilion day seal (auspicious/inauspicious day), yi/ji lists with two-tone markers, day deity · zhi-xing · xiu · chong-sha, the cai/xi/fu deity directions, Pengzu taboos, and the current hour pillar with its deity at the bottom; solar terms and festivals are appended automatically
+- Lunar calculations use `lunar-javascript` (v1.7.9, MIT) – the same algorithm as the Fulu Almanac desktop app – vendored under `entrypoints/newtab/vendor/` and lazy-loaded only when the Almanac skin is active (~300KB chunk), fully offline
+
+### Notes
+
+- Behaviour without the Almanac skin is unchanged from 4.3.10; the default skin remains "Plain"
+- Existing toggles (new style, 12-hour clock, seconds, large AM/PM) still apply to the plain clock; the Almanac card follows the clock size and date size settings
+
 ## 4.3.10 (2026-12-25) Fulu New Tab
 
 ### Features ✨

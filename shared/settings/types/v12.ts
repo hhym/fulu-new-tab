@@ -1,5 +1,7 @@
 import type { SearchSuggestionProviderId } from '../../searchSuggestionProviders'
 
+import type { ClockSkin } from '../../enums'
+
 import type { SettingsSchemaV11 } from './v11'
 
 export type MainPositionType =
@@ -31,6 +33,7 @@ export interface SettingsSchemaV12 extends Omit<
   }
   clock: SettingsSchemaV11['clock'] & {
     gradient: boolean
+    skin: ClockSkin
   }
   perf: SettingsSchemaV11['perf'] & {
     dockEnterAnim: boolean

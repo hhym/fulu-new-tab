@@ -1,0 +1,251 @@
+// 老黄历钟面皮肤：宣纸底 + 朱红印章，取自「福禄老黄历」桌面版的配色与信息编排
+// （纸黄 #fdf6e6→#f4e8d2 / 墨 #2f2418 / 朱红 #b23a2e / 松绿 #3f7a4f / 金 #c39a52）
+
+.almanac {
+  --alm-paper-a: #fdf8ea;
+  --alm-paper-b: #f3e7d1;
+  --alm-ink: #2f2418;
+  --alm-ink-2: #6b5740;
+  --alm-seal: #b23a2e;
+  --alm-gold: #c39a52;
+  --alm-good: #3f7a4f;
+  --alm-bad: #b3483f;
+  --alm-serif: 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC', 'SimSun', serif;
+
+  box-sizing: border-box;
+  width: min(560px, calc(100vw - 40px));
+  margin: 0 auto;
+  padding: 14px 20px 12px;
+  color: var(--alm-ink);
+  font-family: var(--alm-serif);
+  text-align: left;
+  background:
+    radial-gradient(120% 90% at 15% 0%, rgba(255, 255, 255, 0.85), transparent 60%),
+    linear-gradient(158deg, var(--alm-paper-a), var(--alm-paper-b));
+  border: 1px solid color-mix(in oklch, var(--alm-gold), transparent 35%);
+  border-radius: 18px;
+  box-shadow:
+    0 14px 34px color-mix(in oklch, #4a3016, transparent 62%),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  animation: delayedFadeIn 0.3s;
+
+  &__top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+    font-size: 11px;
+    color: var(--alm-ink-2);
+  }
+
+  &__tag {
+    padding: 1px 7px;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #fdf3e0;
+    background: var(--alm-seal);
+    border-radius: 3px;
+  }
+
+  &__ganzhi {
+    letter-spacing: 1px;
+  }
+
+  &__huangdi {
+    margin-left: auto;
+    letter-spacing: 1px;
+    color: color-mix(in oklch, var(--alm-ink-2), transparent 25%);
+  }
+
+  &__body {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  &__main {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__clock {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+  }
+
+  &__time {
+    font-family: inherit;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.06;
+    letter-spacing: 0.5px;
+    color: #241a11;
+  }
+
+  &__colon {
+    margin: 0 1px;
+    font-weight: 600;
+    color: color-mix(in oklch, var(--alm-seal), transparent 15%);
+  }
+
+  &__second {
+    font-size: 0.42em;
+    font-weight: 600;
+    color: var(--alm-ink-2);
+  }
+
+  &__meridiem {
+    font-size: 13px;
+    color: var(--alm-seal);
+  }
+
+  &__lunar {
+    margin-top: 4px;
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  &__week {
+    margin-left: 8px;
+    font-size: 12px;
+    color: var(--alm-ink-2);
+  }
+
+  &__pillars {
+    margin-top: 2px;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    color: var(--alm-ink-2);
+  }
+
+  &__seal {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 74px;
+    height: 74px;
+    color: #fdf3e0;
+    background: radial-gradient(circle at 32% 26%, #c8492f, #98281f 78%);
+    border: 1px solid color-mix(in oklch, #7d1c15, transparent 20%);
+    border-radius: 50%;
+    box-shadow:
+      inset 0 0 0 2px rgba(255, 235, 205, 0.22),
+      0 4px 10px rgba(120, 30, 20, 0.28);
+    transform: rotate(-3deg);
+
+    &--bad {
+      background: radial-gradient(circle at 32% 26%, #6a5b49, #3d3325 78%);
+      border-color: color-mix(in oklch, #2b2318, transparent 20%);
+      box-shadow:
+        inset 0 0 0 2px rgba(255, 235, 205, 0.16),
+        0 4px 10px rgba(40, 30, 20, 0.28);
+    }
+  }
+
+  &__seal-day {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1;
+    text-shadow: 0 1px 0 rgba(120, 30, 20, 0.35);
+  }
+
+  &__seal-luck {
+    margin-top: 2px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    opacity: 0.9;
+  }
+
+  &__yiji {
+    margin-top: 10px;
+    padding: 7px 12px;
+    background: rgba(255, 255, 255, 0.42);
+    border: 1px solid color-mix(in oklch, var(--alm-gold), transparent 62%);
+    border-radius: 10px;
+  }
+
+  &__row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+
+    & + & {
+      margin-top: 4px;
+    }
+  }
+
+  &__key {
+    flex: none;
+    width: 18px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.35;
+    text-align: center;
+
+    &--yi {
+      color: var(--alm-good);
+    }
+
+    &--ji {
+      color: var(--alm-bad);
+    }
+  }
+
+  &__value {
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: #3a2c1d;
+    word-break: break-word;
+  }
+
+  &__meta {
+    margin-top: 5px;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+    color: var(--alm-ink-2);
+
+    &--dim {
+      color: color-mix(in oklch, var(--alm-ink-2), transparent 25%);
+    }
+  }
+
+  &__foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    justify-content: center;
+    padding-top: 6px;
+    margin-top: 7px;
+    font-size: 11px;
+    color: var(--alm-ink-2);
+    border-top: 1px dashed color-mix(in oklch, var(--alm-gold), transparent 55%);
+  }
+
+  &__shichen {
+    color: var(--alm-seal);
+  }
+
+  &__ornament {
+    color: color-mix(in oklch, var(--alm-ink-2), transparent 12%);
+  }
+}
+
+@media (width <= 520px) {
+  .almanac {
+    padding: 12px 14px 10px;
+
+    &__seal {
+      width: 60px;
+      height: 60px;
+    }
+
+    &__seal-day {
+      font-size: 24px;
+    }
+  }
+}

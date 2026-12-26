@@ -1,4 +1,4 @@
-import { BgType, ClockWeight, DrawerDirection, SortMode } from '../enums.ts'
+import { BgType, ClockSkin, ClockWeight, DrawerDirection, SortMode } from '../enums.ts'
 import { BUILT_IN_SEARCH_ENGINE_KEYS } from '../searchEngines.ts'
 import { SEARCH_SUGGESTION_PROVIDER_IDS } from '../searchSuggestionProviders.ts'
 
@@ -15,6 +15,7 @@ export const defaultSettings = {
 
   clock: {
     enabled: true,
+    skin: ClockSkin.Plain,
 
     colorfulNum: true,
     gradient: false,

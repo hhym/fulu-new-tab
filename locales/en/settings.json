@@ -202,6 +202,11 @@
     },
     "newStyle": "New style",
     "newStyleDesc": "When enabled, will simultaneously enable “Show AM/PM” and “Show seconds” and cannot be disabled",
+    "skin": {
+      "title": "Clock skin",
+      "plain": "Plain",
+      "almanac": "Almanac"
+    },
     "secondsTip": "This increases performance usage.",
     "shadow": "Show shadow",
     "showDate": "Show date",

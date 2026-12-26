@@ -19,6 +19,14 @@ export const BgType = {
 } as const
 export type BgType = (typeof BgType)[keyof typeof BgType]
 
+export const ClockSkin = {
+  /** 素面：原有的数字时钟 */
+  Plain: 'plain',
+  /** 老黄历：宣纸卡片 + 农历宜忌 */
+  Almanac: 'almanac',
+} as const
+export type ClockSkin = (typeof ClockSkin)[keyof typeof ClockSkin]
+
 export const DYNAMIC_BG_TYPES = [BgType.Meadow, BgType.Beach, BgType.Ocean, BgType.Map] as const
 export type DynamicBgType = (typeof DYNAMIC_BG_TYPES)[number]
 

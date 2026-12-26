@@ -22,6 +22,7 @@ export default defineConfigWithVueTs(
     '**/.wxt/*',
     '**/temp/*',
     '**/tmp/*',
+    'entrypoints/newtab/vendor/**',
   ]),
 
   ...pluginVue.configs['flat/essential'],

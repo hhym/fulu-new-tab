@@ -202,6 +202,11 @@
     },
     "newStyle": "新风格",
     "newStyleDesc": "若开启将同时开启“显示「上午 / 下午」以及「显示秒钟」且不可关闭",
+    "skin": {
+      "title": "钟面皮肤",
+      "plain": "素面",
+      "almanac": "老黄历"
+    },
     "secondsTip": "开启会增加性能消耗",
     "shadow": "显示阴影",
     "showDate": "显示日期",

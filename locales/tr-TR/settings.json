@@ -202,6 +202,11 @@
     },
     "newStyle": "Yeni stil",
     "newStyleDesc": "Etkinleştirildiğinde, \"ÖÖ/ÖS Göster\" ve \"Saniyeleri Göster\" seçeneklerini aynı anda etkinleştirir ve devre dışı bırakılamaz",
+    "skin": {
+      "title": "Saat görünümü",
+      "plain": "Sade",
+      "almanac": "Takvim"
+    },
     "secondsTip": "Bu, performans kullanımını artırır.",
     "shadow": "Gölge göster",
     "showDate": "Tarihi göster",
